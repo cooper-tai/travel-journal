@@ -1,0 +1,379 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T10:20:00+08:00",
+  "tripTitle": "2027 熊本・久留米・福岡 9 天親子行",
+  "dateRange": {
+    "start": "2027-01-15",
+    "end": "2027-01-23"
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-01-15",
+      "weekday": "五",
+      "title": "飛往熊本 & 市區 Check-in",
+      "baseArea": "熊本市區",
+      "regionGroups": [
+        "1/15 - 1/17熊本市區"
+      ],
+      "hotelId": "hotel-kumamoto",
+      "bookingRefs": [
+        "flight-outbound",
+        "hotel-kumamoto"
+      ],
+      "slots": [
+        {
+          "period": "下午",
+          "time": "14:30 - 17:30",
+          "type": "flight",
+          "title": "桃園 (TPE) → 熊本 (KMJ) CI194",
+          "bookingId": "flight-outbound"
+        },
+        {
+          "period": "傍晚",
+          "time": "18:00 - 19:30",
+          "type": "transit",
+          "title": "熊本機場 → 熊本市區 / 飯店 Check-in",
+          "placeId": "p-01-002-2a66ac",
+          "notes": "搭乘機場利木津巴士往通町筋/櫻町方向"
+        },
+        {
+          "period": "晚上",
+          "time": "19:30 - 21:30",
+          "type": "food",
+          "title": "熊本市區晚餐（下通・上通周邊）",
+          "notes": "可從熊本市區餐廳口袋名單挑選（如勝烈亭、黑亭、こむらさき等）"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-01-16",
+      "weekday": "六",
+      "title": "阿蘇男孩號 & 阿蘇一日遊",
+      "baseArea": "阿蘇",
+      "regionGroups": [
+        "1/16 阿蘇",
+        "1/15 - 1/17熊本市區"
+      ],
+      "hotelId": "hotel-kumamoto",
+      "bookingRefs": [
+        "train-asoboy-outbound",
+        "train-asoboy-inbound"
+      ],
+      "slots": [
+        {
+          "period": "早上",
+          "time": "09:57 - 11:22",
+          "type": "train",
+          "title": "特急あそぼーい！1号（熊本 → 阿蘇）",
+          "bookingId": "train-asoboy-outbound",
+          "notes": "1号車 1番ABD 全景展望席"
+        },
+        {
+          "period": "中午",
+          "time": "11:22 - 12:30",
+          "type": "spot",
+          "title": "阿蘇車站 / 道之驛阿蘇（Aso Roadside Station）",
+          "placeId": "p-02-002-c11e19",
+          "notes": "採買輕食午餐、菓心なかむら"
+        },
+        {
+          "period": "下午",
+          "time": "12:30 - 15:20",
+          "type": "spot",
+          "title": "阿蘇卡德利動物樂園",
+          "placeId": "p-02-004-73a48e",
+          "notes": "親子互動重點行程，預留時間返回阿蘇站"
+        },
+        {
+          "period": "傍晚",
+          "time": "15:56 - 17:08",
+          "type": "train",
+          "title": "特急あそぼーい！4号（阿蘇 → 熊本）",
+          "bookingId": "train-asoboy-inbound",
+          "notes": "4号車 9番A 10番CD"
+        },
+        {
+          "period": "晚上",
+          "time": "17:30 - 20:30",
+          "type": "food",
+          "title": "熊本車站 AMU PLAZA 或市區晚餐",
+          "placeId": "p-01-013-f926c9"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-01-17",
+      "weekday": "日",
+      "title": "熊本城巡禮 → 移動至久留米",
+      "baseArea": "熊本 → 久留米",
+      "regionGroups": [
+        "1/15 - 1/17熊本市區",
+        "1/17 - 1/19 久留米"
+      ],
+      "hotelId": "hotel-kurume",
+      "bookingRefs": [
+        "hotel-kurume"
+      ],
+      "slots": [
+        {
+          "period": "上午",
+          "time": "09:00 - 12:00",
+          "type": "spot",
+          "title": "熊本城（高架特別參觀步道・天守閣）",
+          "placeId": "p-01-003-74e41d"
+        },
+        {
+          "period": "中午",
+          "time": "12:00 - 14:00",
+          "type": "food",
+          "title": "熊本市區午餐 & 退房領行李",
+          "notes": "鶴屋百貨福よし / 上乃裏通雪花山房等"
+        },
+        {
+          "period": "下午",
+          "time": "14:30 - 16:00",
+          "type": "transit",
+          "title": "熊本車站 → 久留米（新幹線或JR）",
+          "placeId": "p-03-002-5a0cd0"
+        },
+        {
+          "period": "傍晚",
+          "time": "16:00 - 18:00",
+          "type": "hotel",
+          "title": "Check-in：Green Rich Hotel Kurume",
+          "placeId": "p-03-001-84c2e4"
+        },
+        {
+          "period": "晚上",
+          "time": "18:30 - 20:30",
+          "type": "food",
+          "title": "久留米市區晚餐",
+          "notes": "待從久留米名單挑選"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-01-18",
+      "weekday": "一",
+      "title": "太宰府一日遊（回程備選：鳥栖 Outlet）",
+      "baseArea": "久留米 → 太宰府（鳥栖）",
+      "regionGroups": [
+        "1/17 - 1/19 久留米"
+      ],
+      "hotelId": "hotel-kurume",
+      "bookingRefs": [],
+      "slots": [
+        {
+          "period": "上午",
+          "time": "09:00 - 12:00",
+          "type": "spot",
+          "title": "西鐵久留米 → 太宰府天滿宮・表參道",
+          "placeId": "p-03-009-d3d19c",
+          "notes": "搭西鐵至二日市轉太宰府線；參拜御神牛、逛 BEAMS JAPAN、吃梅枝餅（かさの家／安武／寺田屋）與天山草莓最中大福"
+        },
+        {
+          "period": "中午",
+          "time": "12:00 - 13:30",
+          "type": "food",
+          "title": "太宰府午餐（炸豬排若葉 太宰府店 等）",
+          "placeId": "p-03-016-50bdb4",
+          "notes": "備選：海鮮丼 竜宮城、暖暮 太宰府站前店"
+        },
+        {
+          "period": "下午",
+          "time": "13:30 - 15:30",
+          "type": "spot",
+          "title": "太宰府遊樂園（親子放電）",
+          "placeId": "p-03-010-e26b46",
+          "notes": "位在太宰府天滿宮後方，適合 5 歲小朋友遊玩"
+        },
+        {
+          "period": "傍晚",
+          "time": "16:00 - 18:30",
+          "type": "backup",
+          "title": "【備選】回程順遊：鳥栖 PREMIUM OUTLETS",
+          "placeId": "p-03-011-4a3702",
+          "notes": "依體力與時間彈性安排；鳥栖站或西鐵小郡站轉巴士前往"
+        },
+        {
+          "period": "晚上",
+          "time": "19:00 - 21:00",
+          "type": "food",
+          "title": "返回久留米市區晚餐",
+          "notes": "可選大砲拉麵 本店、武将ラーメン、Hiyoshimaru 燒鳥、wasyoku kumazoe 等"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-01-19",
+      "weekday": "二",
+      "title": "久留米 → 福岡（中洲川端入住）",
+      "baseArea": "久留米 → 福岡",
+      "regionGroups": [
+        "1/17 - 1/19 久留米",
+        "1/19 - 1/23 福岡"
+      ],
+      "hotelId": "hotel-fukuoka",
+      "bookingRefs": [
+        "hotel-fukuoka"
+      ],
+      "slots": [
+        {
+          "period": "上午",
+          "time": "09:30 - 12:00",
+          "type": "spot",
+          "title": "久留米最後巡禮 & 退房"
+        },
+        {
+          "period": "下午",
+          "time": "13:30 - 15:30",
+          "type": "transit",
+          "title": "移動至福岡 & Check-in 皇家花園CANVAS酒店 福岡中洲",
+          "placeId": "p-04-004-2e72bd"
+        },
+        {
+          "period": "傍晚/晚上",
+          "time": "16:00 - 21:00",
+          "type": "spot",
+          "title": "中洲・天神・博多站周邊逛街與晚餐",
+          "notes": "可安排燒肉、水炊鍋或屋台體驗"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-01-20",
+      "weekday": "三",
+      "title": "福岡／北九州一日遊（小倉・門司港）",
+      "baseArea": "福岡（北九州）",
+      "regionGroups": [
+        "1/19 - 1/23 福岡"
+      ],
+      "hotelId": "hotel-fukuoka",
+      "bookingRefs": [],
+      "slots": [
+        {
+          "period": "上午",
+          "time": "09:00 - 12:00",
+          "type": "spot",
+          "title": "門司港懷舊區（藍翼橋・展望室）",
+          "placeId": "p-04-026-c0a3aa"
+        },
+        {
+          "period": "中午",
+          "time": "12:00 - 14:00",
+          "type": "food",
+          "title": "門司港燒咖哩（Princess Phi Phi / 伽哩本舖 / BEAR FRUITS）"
+        },
+        {
+          "period": "下午",
+          "time": "14:30 - 17:30",
+          "type": "spot",
+          "title": "小倉城・旦過市場（或北九州市立自然歷史博物館）",
+          "placeId": "p-04-031-3092da"
+        },
+        {
+          "period": "晚上",
+          "time": "18:30 - 21:00",
+          "type": "food",
+          "title": "返回福岡市區晚餐（或視體力評估皿倉山夜景）"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-01-21",
+      "weekday": "四",
+      "title": "福岡市區逛街與美食探索",
+      "baseArea": "福岡市區",
+      "regionGroups": [
+        "1/19 - 1/23 福岡"
+      ],
+      "hotelId": "hotel-fukuoka",
+      "bookingRefs": [],
+      "slots": [
+        {
+          "period": "上午",
+          "time": "09:30 - 12:00",
+          "type": "spot",
+          "title": "天神商圈 / Parco / Mina 天神（待細排）"
+        },
+        {
+          "period": "下午",
+          "time": "13:30 - 17:30",
+          "type": "spot",
+          "title": "咖啡甜點 & 購物採買（FUK COFFEE / 大名周邊）"
+        },
+        {
+          "period": "晚上",
+          "time": "18:30 - 21:00",
+          "type": "food",
+          "title": "福岡晚餐（待細排）"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-01-22",
+      "weekday": "五",
+      "title": "福岡彈性日（親子放電／最後採買）",
+      "baseArea": "福岡市區",
+      "regionGroups": [
+        "1/19 - 1/23 福岡"
+      ],
+      "hotelId": "hotel-fukuoka",
+      "bookingRefs": [],
+      "slots": [
+        {
+          "period": "全天",
+          "time": "10:00 - 18:00",
+          "type": "spot",
+          "title": "彈性安排：AEON Mall Fukuoka 親子放電 / 博多站伴手禮總採買",
+          "notes": "可依前幾天未去到的口袋名單彈性補齊"
+        },
+        {
+          "period": "晚上",
+          "time": "18:30 - 21:00",
+          "type": "food",
+          "title": "福岡最後一晚慶功晚餐 & 整理行李"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-01-23",
+      "weekday": "六",
+      "title": "福岡機場搭機返台",
+      "baseArea": "福岡 → 台北",
+      "regionGroups": [
+        "1/19 - 1/23 福岡"
+      ],
+      "hotelId": null,
+      "bookingRefs": [
+        "flight-inbound"
+      ],
+      "slots": [
+        {
+          "period": "早上",
+          "time": "08:00 - 09:00",
+          "type": "transit",
+          "title": "退房前往福岡機場國際線航廈",
+          "placeId": "p-04-001-659e81",
+          "notes": "建議最晚 09:00 前抵達機場辦理報到與免稅採買"
+        },
+        {
+          "period": "上午",
+          "time": "11:00 - 12:35",
+          "type": "flight",
+          "title": "福岡 (FUK) → 桃園 (TPE) CI111",
+          "bookingId": "flight-inbound"
+        }
+      ]
+    }
+  ]
+}

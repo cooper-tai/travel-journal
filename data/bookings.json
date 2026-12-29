@@ -1,0 +1,128 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T10:20:00+08:00",
+  "travelers": {
+    "adults": 2,
+    "children": 1,
+    "note": "含 1 名 5 歲兒童"
+  },
+  "flights": [
+    {
+      "id": "flight-outbound",
+      "direction": "outbound",
+      "airline": "中華航空 China Airlines",
+      "flightNumber": "CI194",
+      "pnr": "",
+      "ticketNumber": "",
+      "cabin": "經濟艙/H",
+      "status": "確認",
+      "date": "2027-01-15",
+      "departure": {
+        "airport": "TPE",
+        "city": "台北桃園",
+        "time": "14:30"
+      },
+      "arrival": {
+        "airport": "KMJ",
+        "city": "熊本",
+        "time": "17:30"
+      }
+    },
+    {
+      "id": "flight-inbound",
+      "direction": "inbound",
+      "airline": "中華航空 China Airlines",
+      "flightNumber": "CI111",
+      "pnr": "",
+      "ticketNumber": "",
+      "cabin": "經濟艙/N",
+      "status": "確認",
+      "date": "2027-01-23",
+      "departure": {
+        "airport": "FUK",
+        "city": "福岡",
+        "time": "11:00"
+      },
+      "arrival": {
+        "airport": "TPE",
+        "city": "台北桃園",
+        "time": "12:35"
+      }
+    }
+  ],
+  "trains": [
+    {
+      "id": "train-asoboy-outbound",
+      "reservationNumber": "",
+      "trainName": "特急あそぼーい！（パノラマ）1号",
+      "date": "2027-01-16",
+      "direction": "outbound",
+      "departure": {
+        "station": "熊本",
+        "time": "09:57"
+      },
+      "arrival": {
+        "station": "阿蘇",
+        "time": "11:22"
+      },
+      "seatClass": "禁煙席 指定席",
+      "seats": "1号車 1番ABD",
+      "passengers": "大人2人 小児1人",
+      "totalFareJpy": 15400,
+      "paymentMethod": "",
+      "bookedAt": "2026-12-16",
+      "notes": "1號車全景展望席第一排"
+    },
+    {
+      "id": "train-asoboy-inbound",
+      "reservationNumber": "",
+      "trainName": "特急あそぼーい！（パノラマ）4号",
+      "date": "2027-01-16",
+      "direction": "inbound",
+      "departure": {
+        "station": "阿蘇",
+        "time": "15:56"
+      },
+      "arrival": {
+        "station": "熊本",
+        "time": "17:08"
+      },
+      "seatClass": "禁煙席 指定席",
+      "seats": "4号車 9番A 10番CD",
+      "passengers": "大人2人 小児1人",
+      "totalFareJpy": 15400,
+      "paymentMethod": "",
+      "bookedAt": "2026-12-16",
+      "notes": "與去程同筆預約合計 15,400 円"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel-kumamoto",
+      "placeId": "p-01-002-2a66ac",
+      "name": "OMO5 熊本 by 星野集團",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-17",
+      "nights": 2,
+      "area": "熊本市區（下通/通町筋）"
+    },
+    {
+      "id": "hotel-kurume",
+      "placeId": "p-03-001-84c2e4",
+      "name": "Green Rich Hotel Kurume",
+      "checkIn": "2027-01-17",
+      "checkOut": "2027-01-19",
+      "nights": 2,
+      "area": "久留米"
+    },
+    {
+      "id": "hotel-fukuoka",
+      "placeId": "p-04-004-2e72bd",
+      "name": "皇家花園CANVAS酒店 福岡中洲",
+      "checkIn": "2027-01-19",
+      "checkOut": "2027-01-23",
+      "nights": 4,
+      "area": "福岡-中洲川端"
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T09:46:00+08:00",
+  "sourceTitle": "2027福岡參考資料",
+  "dedupeNote": "後續進版時，若 url 已存在且 parsed == true（或 parseStatus == 'parsed'），將自動略過不重複剖析。",
+  "categories": [
+    "美食攻略與清單",
+    "單店美食推薦",
+    "甜點與伴手禮",
+    "咖啡與飲品",
+    "親子景點",
+    "失效連結"
+  ],
+  "references": [
+    {
+      "id": "ref-001",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1AHDizjbki/?mibextid=wwXIfr",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "單店美食推薦",
+      "region": "福岡-今泉",
+      "tags": [
+        "海鮮丼",
+        "天婦羅",
+        "單店"
+      ],
+      "title": "福岡必吃丼飯店「魚忠」",
+      "author": "單_單小姐",
+      "summary": "推薦福岡市中央區今泉的丼飯店「魚忠」，除了海鮮丼之外，天婦羅與炸蝦也很推薦。",
+      "extractedPlaces": [
+        {
+          "name": "魚忠",
+          "area": "福岡-今泉",
+          "address": "1 Chome-18-26 Imaizumi, Chuo Ward, Fukuoka, 810-0021 日本"
+        }
+      ]
+    },
+    {
+      "id": "ref-002",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/v/14z9B9Ez9Xe/?",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "甜點與伴手禮",
+      "region": "福岡-博多車站",
+      "tags": [
+        "甜點",
+        "烘焙",
+        "伴手禮",
+        "博多車站"
+      ],
+      "title": "福岡博多車站必吃 4 間甜點／烘焙店",
+      "author": "Benson班森",
+      "summary": "介紹博多車站周邊 4 間必吃烘焙甜點：MIGNON 小可頌（推巧克力）、LeClerc 可麗露（原味/起士/焦糖）、KIKUTARO 迷你奶油銅鑼燒、如水庵水果大福（橘子/草莓）。",
+      "extractedPlaces": [
+        {
+          "name": "MIGNON 博多店",
+          "area": "博多車站內",
+          "hours": "07:00-23:00"
+        },
+        {
+          "name": "LeClerc 可麗露",
+          "area": "博多車站內",
+          "hours": "09:00-21:00"
+        },
+        {
+          "name": "KIKUTARO",
+          "area": "博多站外步行3分鐘（都ホテル博多1F）",
+          "hours": "09:30-21:00"
+        },
+        {
+          "name": "如水庵 博多Ming二號店",
+          "area": "博多車站內",
+          "hours": "08:00-21:00"
+        }
+      ]
+    },
+    {
+      "id": "ref-003",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1AQVd97pXL/?",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區",
+      "tags": [
+        "美食清單",
+        "燒肉",
+        "咖啡",
+        "拉麵"
+      ],
+      "title": "日本福岡 10 間美食推薦清單",
+      "author": "Albee欸唷比",
+      "summary": "收錄 10 間福岡美食：燒肉上、麵屋いし井（明太子烏龍麵）、ANTIQUE、&Locals（福岡美術館）、Fuglen、明太中毒（屋台）、I‘m donut?、焼肉 すどう 春吉、ShinShin拉麵、日本茶 5toku（由布院抹茶）。",
+      "extractedPlaces": [
+        {
+          "name": "燒肉上"
+        },
+        {
+          "name": "麵屋いし井"
+        },
+        {
+          "name": "ANTIQUE"
+        },
+        {
+          "name": "&Locals"
+        },
+        {
+          "name": "Fuglen"
+        },
+        {
+          "name": "明太中毒"
+        },
+        {
+          "name": "I'm donut?"
+        },
+        {
+          "name": "焼肉 すどう 春吉"
+        },
+        {
+          "name": "ShinShin拉麵"
+        },
+        {
+          "name": "日本茶 5toku"
+        }
+      ]
+    },
+    {
+      "id": "ref-004",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/GjLKDmkUs",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "親子景點",
+      "region": "福岡-糟屋郡（博多直達巴士）",
+      "tags": [
+        "親子友善",
+        "購物",
+        "室內遊戲區",
+        "動物咖啡"
+      ],
+      "title": "福岡親子放電景點：AEON Mall Fukuoka",
+      "author": "@hakata_koharu",
+      "summary": "推薦帶小孩放電的 AEON Mall Fukuoka（注意搜尋全名避免找錯分店）。室外遊戲區寬敞，3F 有收費遊戲區「ちきゅうのにわ」、狗狗咖啡「Rio」與小豬咖啡「mipig cafe」，博多站有直達巴士。",
+      "extractedPlaces": [
+        {
+          "name": "AEON Mall Fukuoka",
+          "area": "福岡近郊",
+          "notes": "3F有ちきゅうのにわ、Rio、mipig cafe；博多站有直達巴士"
+        }
+      ]
+    },
+    {
+      "id": "ref-005",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/EIFLnsyYS",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "咖啡與飲品",
+      "region": "日本全國（星巴克）",
+      "tags": [
+        "星巴克",
+        "飲品推薦"
+      ],
+      "title": "日本星巴克必點兩款飲料",
+      "author": "@0129ruby",
+      "summary": "推薦日本星巴克兩款飲品：熱的「花果香白巧克力奶茶」、冰的「焦糖奶蓋焙茶拿鐵」（含慕斯奶泡僅供冰飲）。",
+      "extractedPlaces": []
+    },
+    {
+      "id": "ref-006",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/K3SIHFRni",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "咖啡與飲品",
+      "region": "日本全國（星巴克）",
+      "tags": [
+        "星巴克",
+        "客製化點單",
+        "焙茶拿鐵"
+      ],
+      "title": "日本星巴克客製化焙茶拿鐵配方",
+      "author": "@yao.eat.yao",
+      "summary": "焙茶&經典茶拿鐵（ほうじ茶クラシックティーラテ）客製配方：少糖（ライトシロップ/白巧克力風味糖漿）、少冰（ライトアイス）、加奶泡（ムースフォーム追加 +55円）。",
+      "extractedPlaces": []
+    },
+    {
+      "id": "ref-007",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/H7-vRCsUW",
+      "parsed": false,
+      "parseStatus": "unavailable",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "失效連結",
+      "region": "",
+      "tags": [
+        "失效"
+      ],
+      "title": "貼文已失效或無法存取（error=invalid_post）",
+      "author": "",
+      "summary": "開啟後跳轉至 Threads 無效貼文錯誤頁，無法讀取內容。",
+      "extractedPlaces": []
+    },
+    {
+      "id": "ref-008",
+      "platform": "blog",
+      "url": "https://goodxssss.com/best-fukuoka-yakiniku-restaurants/",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:45:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區",
+      "tags": [
+        "燒肉",
+        "和牛",
+        "美食清單"
+      ],
+      "title": "福岡燒肉推薦 2026｜天神燒肉・博多和牛20選",
+      "author": "goodxssss.com",
+      "summary": "整理 20 間福岡必吃燒肉名店（含焼肉すどう 春吉、タンテール富士、たんか 清川本店、大東園 離れ 祇園亭、肉の雷橋、西中州焼肉 きらく、やきにくのバクロ 博多店等）。",
+      "extractedPlaces": [
+        {
+          "name": "焼肉すどう 春吉"
+        },
+        {
+          "name": "タンテール富士"
+        },
+        {
+          "name": "たんか 清川本店"
+        },
+        {
+          "name": "アカミヤコウシ"
+        },
+        {
+          "name": "力飯店"
+        },
+        {
+          "name": "玄風館 千代店"
+        },
+        {
+          "name": "泰元 本館"
+        },
+        {
+          "name": "焼肉ホルモン人生大ちゃん"
+        },
+        {
+          "name": "焼肉 仙匠"
+        },
+        {
+          "name": "焼肉 宮中"
+        },
+        {
+          "name": "赤身焼肉USHIO"
+        },
+        {
+          "name": "神戸焼肉かんてき 春吉店"
+        },
+        {
+          "name": "泰元 別館"
+        },
+        {
+          "name": "大東園 離れ 祇園亭"
+        },
+        {
+          "name": "肉の雷橋"
+        },
+        {
+          "name": "西中州焼肉 きらく"
+        },
+        {
+          "name": "ジャストミート 大名店"
+        },
+        {
+          "name": "焼肉慶州 春吉店"
+        },
+        {
+          "name": "焼肉 牛仙人"
+        },
+        {
+          "name": "やきにくのバクロ 博多店"
+        }
+      ]
+    },
+    {
+      "id": "ref-009",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/FTnSCHGHY",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區（含小倉）",
+      "tags": [
+        "燒鳥",
+        "百名店",
+        "美食清單"
+      ],
+      "title": "2026日本燒鳥百名店！福岡15家入選",
+      "author": "@zennomadfukuoka",
+      "summary": "食べログ 2026「焼き鳥 WEST 百名店」福岡入選 15 家（14 家在福岡市內、1 家在小倉），部分採預約制或套餐制。",
+      "extractedPlaces": [
+        {
+          "name": "益子",
+          "area": "大名・赤坂・警固"
+        },
+        {
+          "name": "ひょご鳥",
+          "area": "大名・赤坂・警固"
+        },
+        {
+          "name": "鳥カミ GARDEN CITY",
+          "area": "大名・赤坂・警固"
+        },
+        {
+          "name": "警固 ふるや",
+          "area": "大名・赤坂・警固"
+        },
+        {
+          "name": "焼とり 鳥次",
+          "area": "大名・赤坂・警固"
+        },
+        {
+          "name": "焼鳥 まこ",
+          "area": "藥院・平尾・高砂"
+        },
+        {
+          "name": "焼き鳥 とりら",
+          "area": "藥院・平尾・高砂"
+        },
+        {
+          "name": "焼き鳥 貴",
+          "area": "藥院・平尾・高砂"
+        },
+        {
+          "name": "焼鳥 森本",
+          "area": "春吉・渡邊通・西中洲"
+        },
+        {
+          "name": "鳥ゆう",
+          "area": "春吉・渡邊通・西中洲"
+        },
+        {
+          "name": "焼き鳥 こと",
+          "area": "春吉・渡邊通・西中洲"
+        },
+        {
+          "name": "焼き鳥 松元 西中洲店",
+          "area": "春吉・渡邊通・西中洲"
+        },
+        {
+          "name": "鳥鶏研究団",
+          "area": "博多"
+        },
+        {
+          "name": "焼鳥 弁慶 西新店",
+          "area": "西新"
+        },
+        {
+          "name": "焼鳥 朝比奈",
+          "area": "小倉"
+        }
+      ]
+    },
+    {
+      "id": "ref-010",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/FWpNFmw2G",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區（含門司港/由布院）",
+      "tags": [
+        "實測心得",
+        "美食清單",
+        "明太子麵包",
+        "購物"
+      ],
+      "title": "福岡美食 25 選實測心得",
+      "author": "@mylostai",
+      "summary": "25 間福岡周邊美食實測：推 Pain Stock、Full Full（建議LINE預訂）、努努雞、FUK COFFEE 布丁冰淇淋、大東園、dacō、Mignon、喜水丸、吉吾炸雞、極味屋、さしす、まるとく食堂；一幸舍/治一郎/TruffleBAKERY/一双較普通；逛街推天神 mina。",
+      "extractedPlaces": [
+        {
+          "name": "Pain Stock"
+        },
+        {
+          "name": "The Full Full Hakata"
+        },
+        {
+          "name": "FUK COFFEE"
+        },
+        {
+          "name": "燒肉大東園 本店"
+        },
+        {
+          "name": "dacō"
+        },
+        {
+          "name": "博多一番街喜水丸"
+        },
+        {
+          "name": "極味屋"
+        },
+        {
+          "name": "すし酒場さしす"
+        },
+        {
+          "name": "博多三昧 まるとく食堂"
+        },
+        {
+          "name": "天神 mina",
+          "notes": "逛街推薦（UQ、GU、Loft）"
+        }
+      ]
+    },
+    {
+      "id": "ref-011",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/EKPcxsHrF",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "親子景點",
+      "region": "北九州-八幡東區",
+      "tags": [
+        "親子友善",
+        "博物館",
+        "恐龍",
+        "北九州"
+      ],
+      "title": "北九州市立自然歷史博物館（親子恐龍景點）",
+      "author": "@babyaiden88",
+      "summary": "館內有 1:1 恐龍標本與 8 分鐘震撼小劇場、票價便宜；附近有 Outlet 與永旺夢樂城可安排同日順遊（可搭配小倉/門司港行程）。",
+      "extractedPlaces": [
+        {
+          "name": "北九州市立自然歷史博物館",
+          "area": "北九州-八幡東區",
+          "address": "2 Chome-4-1 Higashida, Yahatahigashi Ward, Kitakyushu, Fukuoka 805-0071 日本"
+        }
+      ]
+    },
+    {
+      "id": "ref-012",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/EDgQMrhFk",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "單店美食推薦",
+      "region": "福岡-天神",
+      "tags": [
+        "炸豬排",
+        "排隊名店",
+        "單店"
+      ],
+      "title": "とんかつ わか葉（炸豬排 Wakaba 天神本店）",
+      "author": "@wen_chieh_lu2025",
+      "summary": "低溫熟成炸豬排（粉紅斷面、軟嫩多汁），選用糸島「伝助豚」，網友建議高溫與低溫各點一份，需現場排隊。",
+      "extractedPlaces": [
+        {
+          "name": "とんかつ わか葉 天神本店",
+          "area": "福岡-天神",
+          "address": "福岡縣福岡市中央區天神 1-15-36 天神A大樓 1F"
+        }
+      ]
+    },
+    {
+      "id": "ref-013",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/D3eY6ISqT",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "甜點與伴手禮",
+      "region": "福岡-博多車站／太宰府",
+      "tags": [
+        "伴手禮",
+        "八女茶",
+        "蕨餅",
+        "博多車站"
+      ],
+      "title": "博多車站八女茶夾心餅乾＆太宰府抹茶蕨餅",
+      "author": "@yichen_0326",
+      "summary": "推薦 pâtisserie ichiryu「福岡 八女茶 The Umamicha Premium MILKY SAND」（博多車站博多口店，微苦大人系茶香夾心餅），另推薦太宰府抹茶蕨餅。",
+      "extractedPlaces": [
+        {
+          "name": "pâtisserie ichiryu 博多口店",
+          "area": "博多車站",
+          "notes": "八女茶夾心餅乾伴手禮"
+        }
+      ]
+    },
+    {
+      "id": "ref-014",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/EI-5IVSH_",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "熊本",
+      "tags": [
+        "熊本美食",
+        "美食清單",
+        "燒肉",
+        "咖啡廳"
+      ],
+      "title": "熊本美食 7 家推薦",
+      "author": "@natasha.travals",
+      "summary": "推薦 7 間熊本美食：勝烈亭炸豬排、迴轉壽司 めっけもん（Mekkemon）、海鮮家福伸、和牛燒肉 LIEBE、たかもとや 熊本駅店（黑酢南蠻雞）、菓舖 まるいわ（剉冰/銅鑼燒）、珈琲回廊（百年町家咖啡）。",
+      "extractedPlaces": [
+        {
+          "name": "勝烈亭"
+        },
+        {
+          "name": "迴轉寿司 めっけもん"
+        },
+        {
+          "name": "海鮮家福伸"
+        },
+        {
+          "name": "和牛燒肉 LIEBE"
+        },
+        {
+          "name": "黒酢チキン南蛮定食 たかもとや 熊本駅店"
+        },
+        {
+          "name": "菓舖 まるいわ"
+        },
+        {
+          "name": "珈琲回廊"
+        }
+      ]
+    },
+    {
+      "id": "ref-015",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/G4S4FVJVk",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區",
+      "tags": [
+        "美食清單",
+        "拉麵",
+        "水炊鍋",
+        "牛腸鍋"
+      ],
+      "title": "福岡美食吃這15間就夠了（2026-07版）",
+      "author": "@roolez553",
+      "summary": "福岡 15 間經典美食：一蘭總本店、博多一幸舍、元祖長濱屋、鐵鍋餃子たつみ、天麩羅ひらお、表邊豚骨拉麵、もつ鍋おおやま、水炊き長野、鰻屋柳川屋、博多うどん大力、とりかわ粋恭、博多華味鳥、鮨專門店しんのすけ、梅山鐵平食堂、ShinShin。",
+      "extractedPlaces": [
+        {
+          "name": "一蘭總本店"
+        },
+        {
+          "name": "もつ鍋おおやま"
+        },
+        {
+          "name": "水炊き長野"
+        },
+        {
+          "name": "博多華味鳥"
+        },
+        {
+          "name": "梅山鐵平食堂"
+        },
+        {
+          "name": "天麩羅ひらお"
+        }
+      ]
+    },
+    {
+      "id": "ref-016",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/Hry-rAnTm",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區（含福岡機場/糸島）",
+      "tags": [
+        "必吃",
+        "需預訂",
+        "水炊鍋",
+        "和牛"
+      ],
+      "title": "福岡必吃 5 家餐廳與預約心得",
+      "author": "@weiwe_51",
+      "summary": "1. 福岡機場竹乃屋（看飛機吃雞皮串）、2. 中洲 焼肉処 石原牛、3. 天神 だしいなり海木（高湯豆皮壽司，需預訂）、4. 糸島 福吉牡蠣小屋、5. 博多華味鳥。",
+      "extractedPlaces": [
+        {
+          "name": "竹乃屋 福岡機場店",
+          "area": "福岡機場"
+        },
+        {
+          "name": "焼肉処 石原牛",
+          "area": "中洲"
+        },
+        {
+          "name": "だしいなり海木",
+          "area": "天神",
+          "notes": "需提前預訂"
+        },
+        {
+          "name": "福吉牡蠣小屋",
+          "area": "糸島福吉"
+        },
+        {
+          "name": "博多華味鳥",
+          "area": "博多"
+        }
+      ]
+    },
+    {
+      "id": "ref-017",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/ELi6WrxWg",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "咖啡與飲品",
+      "region": "日本全國（星巴克）",
+      "tags": [
+        "星巴克",
+        "期間限定",
+        "抹茶",
+        "焙茶"
+      ],
+      "title": "日本星巴克年底抹茶與焙茶新品情報",
+      "author": "@niu__0609",
+      "summary": "12/26 起推出濃厚抹茶奶油星冰樂/拿鐵（抹茶粉1.5倍）、深焙焙茶星冰樂/拿鐵，皆僅供 Tall 尺寸（¥620–¥720）。",
+      "extractedPlaces": []
+    },
+    {
+      "id": "ref-018",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/DqGzrz4FP",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-多區",
+      "tags": [
+        "美食清單",
+        "烏龍麵",
+        "水炊鍋",
+        "壽司"
+      ],
+      "title": "福岡美食吃這15間就夠了（2026-12版）",
+      "author": "@roolez553",
+      "summary": "與 ref-015 同作者的年底更新版 15 間清單，新增葉隠うどん、博多祇園鉄なべ、河太郎、元祖赤のれん節ちゃんラーメン、おすしや飯すけ等分店與名單調整。",
+      "extractedPlaces": [
+        {
+          "name": "葉隠うどん"
+        },
+        {
+          "name": "博多祇園鉄なべ"
+        },
+        {
+          "name": "河太郎"
+        },
+        {
+          "name": "元祖赤のれん節ちゃんラーメン"
+        },
+        {
+          "name": "おすしや飯すけ"
+        }
+      ]
+    },
+    {
+      "id": "ref-019",
+      "platform": "gmaps",
+      "url": "https://maps.app.goo.gl/nS3dYoPV4fdCsBYX8?g_st=ic",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:45:00+08:00",
+      "category": "單店美食推薦",
+      "region": "福岡-大名",
+      "tags": [
+        "串燒",
+        "居酒屋",
+        "單店"
+      ],
+      "title": "Toribudo Daimyo（とりぶどう 大名）",
+      "author": "Google Maps",
+      "summary": "位於福岡市中央區大名的串燒／居酒屋（Toribudo Daimyo）。",
+      "extractedPlaces": [
+        {
+          "name": "Toribudo Daimyo",
+          "area": "福岡-大名",
+          "address": "1 Chome-9-15 Daimyo, Chuo Ward, Fukuoka, 810-0041 日本"
+        }
+      ]
+    },
+    {
+      "id": "ref-020",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/NTl197r8X",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-29T09:46:00+08:00",
+      "category": "單店美食推薦",
+      "region": "福岡-大名",
+      "tags": [
+        "串燒",
+        "烤雞皮",
+        "居酒屋",
+        "單店"
+      ],
+      "title": "一皮入魂（博多かわっこ 福岡大名店）",
+      "author": "@beesytraveling",
+      "summary": "大名區串燒居酒屋，烤雞皮與特色串燒（酪梨豬肉串、鳥蛋豬肉串、紫蘇葉豬肉串）好吃且不死鹹，吃完可散步去大濠公園。",
+      "extractedPlaces": [
+        {
+          "name": "博多かわっこ 福岡大名店（一皮入魂）",
+          "area": "福岡-大名"
+        }
+      ]
+    }
+  ]
+}

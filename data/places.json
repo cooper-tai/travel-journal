@@ -1,0 +1,1425 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T11:00:00+08:00",
+  "source": {
+    "myMapsId": "1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE",
+    "myMapsUrl": "https://www.google.com/maps/d/viewer?mid=1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE"
+  },
+  "regionGroups": [
+    {
+      "id": "day-group-1",
+      "title": "1/15 - 1/17熊本市區",
+      "count": 29
+    },
+    {
+      "id": "day-group-2",
+      "title": "1/16 阿蘇",
+      "count": 4
+    },
+    {
+      "id": "day-group-3",
+      "title": "1/17 - 1/19 久留米",
+      "count": 26
+    },
+    {
+      "id": "day-group-4",
+      "title": "1/19 - 1/23 福岡",
+      "count": 52
+    }
+  ],
+  "places": [
+    {
+      "id": "p-01-001-83dbc3",
+      "name": "熊本機場",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "交通-機場",
+      "tags": [],
+      "lat": 32.8349978,
+      "lng": 130.8589779,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E6%A9%9F%E5%A0%B4",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-002-2a66ac",
+      "name": "OMO5 熊本 by 星野集團",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "飯店",
+      "tags": [],
+      "lat": 32.8027929,
+      "lng": 130.7100672,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=OMO5+%E7%86%8A%E6%9C%AC+by+%E6%98%9F%E9%87%8E%E9%9B%86%E5%9C%98",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-003-74e41d",
+      "name": "熊本城",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8061859,
+      "lng": 130.7058335,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%9F%8E",
+      "notes": "親子亮點： 沿著高架特別參觀步道能近距離觀察地震修復中的石垣與城郭，天守閣內部透過生動的數位模型與動畫展示歷史故事，頂樓展望台更可俯瞰整個熊本市區與遠方的阿蘇山脈。\n\n營業時間： 09:00–17:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-004-8f0555",
+      "name": "熊本鶴屋百貨公司 福よし 熔岩漢堡排餐廳",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 32.80232,
+      "lng": 130.711005,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E9%B6%B4%E5%B1%8B%E7%99%BE%E8%B2%A8%E5%85%AC%E5%8F%B8+%E7%A6%8F%E3%82%88%E3%81%97+%E7%86%94%E5%B2%A9%E6%BC%A2%E5%A0%A1%E6%8E%92%E9%A4%90%E5%BB%B3",
+      "notes": "料理特色： 主打九州黑毛和牛漢堡排，高溫鐵板可依大人與小孩需求調整肉排全熟度（提醒留意鐵板高溫防燙）。\n\n營業時間： 11:00–21:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-005-f7a84a",
+      "name": "勝烈亭 新市街本店",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 32.798616,
+      "lng": 130.705876,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E7%83%88%E4%BA%AD+%E6%96%B0%E5%B8%82%E8%A1%97%E6%9C%AC%E5%BA%97+%E7%86%8A%E6%9C%AC",
+      "notes": "料理特色： 六白黑豚炸豬排外酥內嫩，另也有小朋友普遍喜愛的炸蝦、可樂餅與兒童套餐。\n\n營業時間： 11:00–21:30（週五晚餐建議先抽號碼牌，掃 QR Code 看進度即可帶小孩先逛商店街）",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-006-46c1f6",
+      "name": "上乃裏通り雪花山房",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8049771,
+      "lng": 130.712223,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E4%B9%83%E8%A3%8F%E9%80%9A%E3%82%8A%E9%9B%AA%E8%8A%B1%E5%B1%B1%E6%88%BF+%E7%86%8A%E6%9C%AC",
+      "notes": "親子友善亮點： 店內為溫潤的木質日式空間，氛圍安靜雅致，除冷蕎麥麵外亦有溫熱湯麵、天婦羅與親子丼等米飯料理，小孩容易入口。\n\n料理特色： 每日以嚴選蕎麥粉現磨手打，湯頭採用天然昆布與柴魚熬製，清淡無負擔。\n\n營業時間： 17:30–21:30（週五正常營業）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-007-1b2332",
+      "name": "3COINS+PLUS",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.8033598,
+      "lng": 130.7107245,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=3COINS%2BPLUS+%E7%86%8A%E6%9C%AC",
+      "notes": "在2F, 營業至19:30, 退稅在B1或者對面百貨",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-008-78d994",
+      "name": "拉麵老店 こむらさき",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8061091,
+      "lng": 130.7113771,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8B%89%E9%BA%B5%E8%80%81%E5%BA%97+%E3%81%93%E3%82%80%E3%82%89%E3%81%95%E3%81%8D+%E7%86%8A%E6%9C%AC",
+      "notes": "親子與口味亮點： 湯頭結合豚骨與雞骨熬製，比傳統濃郁系豚骨更清爽不油膩，並撒上香脆的炸蒜片代替重口味黑麻油，5 歲小朋友的接受度非常高；店內除吧台外也設有 4 人桌席，帶小孩入座較無壓力。\n\n營業時間： 11:00–15:30、18:00–21:30。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-009-6acf4a",
+      "name": "熊本拉麵黑亭 熊本下通店",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8008669,
+      "lng": 130.7081925,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E6%8B%89%E9%BA%B5%E9%BB%91%E4%BA%AD+%E7%86%8A%E6%9C%AC%E4%B8%8B%E9%80%9A%E5%BA%97",
+      "notes": "親子與口味亮點： 招牌「玉子入拉麵」會在濃厚豚骨湯頭中加入兩顆生蛋黃，拌開後湯頭變得溫潤滑順；店內設有桌席並提供兒童餐具，另外也有煎餃、叉燒飯等副餐可點給小朋友分食。\n\n營業時間： 10:30–23:00（無中場休息，晚餐時段彈性高）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-010-f3d033",
+      "name": "熊本拉麵 桂花 本店",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8018279,
+      "lng": 130.7074483,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E6%8B%89%E9%BA%B5+%E6%A1%82%E8%8A%B1+%E6%9C%AC%E5%BA%97",
+      "notes": "親子與口味亮點： 必點「太肉麵」配有一大塊燉得軟嫩入味的帶皮五花肉與高麗菜，肉質軟爛好咬、蔬菜量多，很適合分給 5 歲兒童配飯或配麵吃。\n\n營業時間： 週五營業至凌晨 01:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-011-c9aaac",
+      "name": "熊本車站",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 32.7901524,
+      "lng": 130.6890156,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E8%BB%8A%E7%AB%99",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-012-b77dce",
+      "name": "Sundrug Kumamoto Kamitori",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.8034583,
+      "lng": 130.7103514,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sundrug+Kumamoto+Kamitori+%E7%86%8A%E6%9C%AC",
+      "notes": "營業時間： 09:00–22:30。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-013-f926c9",
+      "name": "AMU PLAZA 熊本",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.7890049,
+      "lng": 130.6886689,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=AMU+PLAZA+%E7%86%8A%E6%9C%AC",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-014-3b8b6f",
+      "name": "勝烈亭 AMU PLAZA熊本店",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.7892769,
+      "lng": 130.6887966,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E7%83%88%E4%BA%AD+AMU+PLAZA%E7%86%8A%E6%9C%AC%E5%BA%97",
+      "notes": "親子與口味亮點： 相比新市街本店，百貨分店環境新穎、排隊動線舒適，同樣享有鹿兒島六白黑豚炸豬排以及白飯、高麗菜絲、味噌湯免費續加服務。\n\n營業時間： 11:00–22:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-015-372d00",
+      "name": "Bic Camera Kumamoto",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.7909844,
+      "lng": 130.6897699,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bic+Camera+Kumamoto+%E7%86%8A%E6%9C%AC",
+      "notes": "必逛亮點： 除日本家電與 3C 產品外，亦設有藥妝區與玩具模型樓層，可使用海外旅客專屬免稅優惠券。\n\n營業時間： 10:00–20:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-016-34136a",
+      "name": "UNIQLO AMU PLAZA Kumamoto Store",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.7890049,
+      "lng": 130.6886689,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=UNIQLO+AMU+PLAZA+Kumamoto+Store+%E7%86%8A%E6%9C%AC",
+      "notes": "熊本車站共構商場「AMU PLAZA 熊本」的 4 樓\n購物亮點： 位於大型百貨商場內，走道寬敞好逛，可與商場其他專櫃一同辦理免稅退稅（請留意商場退稅櫃台辦理時間）。\n\n營業時間： 10:00–20:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-017-716412",
+      "name": "GU Amu Plaza Kumamoto",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.7885767,
+      "lng": 130.6889116,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=GU+Amu+Plaza+Kumamoto+%E7%86%8A%E6%9C%AC",
+      "notes": "商場的 5 樓（UNIQLO 正樓上）\n購物亮點： 價格親民、流行單品與兒童服飾豐富，適合與 4 樓的 UNIQLO 搭配採購。\n\n營業時間： 10:00–20:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-018-1e6df7",
+      "name": "Tarachine Breakfast",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.789055,
+      "lng": 130.689908,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tarachine+Breakfast+%E7%86%8A%E6%9C%AC",
+      "notes": "提供傳統日式家庭早餐定食\n親子與口味亮點： 提供現煮白飯、烤魚、玉子燒與手作味噌湯的溫暖和食早餐，份量適中且無過度調味，讓大人與小孩在搭火車前能好好吃頓熱飯（注意：週日公休，僅適合 1/16 週六前往）。\n\n營業時間： 週二至週六 07:00–11:00（週日、週一公休）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-019-4b64c6",
+      "name": "Seattle's Best Coffee",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.7893899,
+      "lng": 130.6888888,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Seattle%27s+Best+Coffee+%E7%86%8A%E6%9C%AC",
+      "notes": "07:00 即開始營業，是提早到車站候車時最省時、座位最充裕的連鎖咖啡店\n\n親子與口味亮點： 提供熱壓三明治、可頌、鬆餅與熱牛奶/果汁，出餐速度快，方便抓準「阿蘇男孩！1號」發車時間，也可外帶上列車享用。\n\n營業時間： 每日 07:00–22:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-020-3ffb50",
+      "name": "flour + water熊本",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8027929,
+      "lng": 130.7100672,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=flour+%2B+water%E7%86%8A%E6%9C%AC",
+      "notes": "親子與口味亮點： 早午餐套餐可自選多款現烤麵包（如招牌鬆軟吐司、可頌與鹹甜餐包）搭配濃湯或沙拉，麵包口感極度鬆軟香甜，5 歲兒童接受度極高；若不想排隊內用，也可直接買麵包回飯店吃。\n\n營業時間： 每日 09:00–17:00（週日早午餐熱門，建議 09:00 開門時就下樓排隊）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-021-3411b1",
+      "name": "Step Sports Kumamoto",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.8069056,
+      "lng": 130.7116387,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Step+Sports+Kumamoto+%E7%86%8A%E6%9C%AC",
+      "notes": "購物亮點： 專精於慢跑鞋與競速鞋款，HOKA 經典緩震與穩定支撐系列（如 Bondi、Clifton、Arahi 等）陳列完整，店員對跑鞋版型與足型測量熟悉，也較容易找到寬楦（2E）尺寸。\n\n營業時間： 每日 11:00–20:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-022-336945",
+      "name": "櫻之馬場 城彩苑",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8036711,
+      "lng": 130.7037558,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%AB%BB%E4%B9%8B%E9%A6%AC%E5%A0%B4+%E5%9F%8E%E5%BD%A9%E8%8B%91+%E7%86%8A%E6%9C%AC",
+      "notes": "親子亮點： 園區路面平坦好走，集結多間熊本特色小吃（如海膽可樂餅、阿蘇鮮乳霜淇淋、菅乃屋馬肉可樂餅）與伴手禮店，週日也常有「熊本城迎賓武將隊」的精彩表演，很適合順便解決午餐。\n\n營業時間： 09:00–18:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-023-aad9a2",
+      "name": "水前寺成趣園",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.7911584,
+      "lng": 130.7333645,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%88%90%E8%B6%A3%E5%9C%92+%E7%86%8A%E6%9C%AC",
+      "notes": "親子亮點： 庭園內的迷你「富士山」造景與池塘裡成群悠游的錦鯉非常吸引 5 歲小朋友（入口處可購買魚飼料體驗餵魚），且參道上有許多和菓子與抹茶小店可品嚐點心。\n\n營業時間： 08:30–17:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-024-82265f",
+      "name": "熊本市動植物園",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.7745613,
+      "lng": 130.7476687,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+      "notes": "親子亮點： 門票親民，除了能近距離看到長頸鹿、大象、企鵝與水豚外，園區內還設有小型兒童遊樂園（旋轉木馬、小火車等設施），非常契合 5 歲幼童的體力與喜好。\n\n營業時間： 週二至週日 09:00–17:00（週一公休，1/17 週日正常開放）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-025-8baa9f",
+      "name": "熊本市立現代美術館",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8031985,
+      "lng": 130.7108909,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%B8%82%E7%AB%8B%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+      "notes": "親子亮點： 館內常設的「兒童藝術區」與繪本圖書空間非常適合 5 歲小朋友翻閱繪本與互動休息，且動線寬敞、設有電梯與乾淨的親子洗手間（另有質感很好的 熊本市現代美術館 ミュージアムショップ 可逛）。\n\n營業時間： 週一、週三至週日 10:00–20:00（週二公休）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-026-32bb2a",
+      "name": "加藤神社",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.8071318,
+      "lng": 130.7053316,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8A%A0%E8%97%A4%E7%A5%9E%E7%A4%BE+%E7%86%8A%E6%9C%AC",
+      "notes": "這座神社的境內能以完全無遮蔽的角度近距離仰望熊本城天守閣。\n親子亮點： 參拜路線短、腹地小巧不費體力，如果不想花太多時間走進熊本城付費區，來這裡參拜兼拍全家福非常省力又經典。\n\n營業時間： 每日 08:00–17:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-027-0f4179",
+      "name": "Foodway Sakuramachi Kumamoto 超市",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.8003709,
+      "lng": 130.7037298,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Foodway+Sakuramachi+Kumamoto+%E8%B6%85%E5%B8%82+%E7%86%8A%E6%9C%AC",
+      "notes": "營業時間：每日 10:00 – 22:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-028-2d8423",
+      "name": "業務超市 Karashima Koen Ten",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.7991931,
+      "lng": 130.7034143,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A5%AD%E5%8B%99%E8%B6%85%E5%B8%82+Karashima+Koen+Ten+%E7%86%8A%E6%9C%AC",
+      "notes": "主打大包裝與高性價比的食品及調味料，就在辛島公園附近。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-01-029-efd4f9",
+      "name": "BREEZE",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5892458,
+      "lng": 130.4190482,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=BREEZE+%E7%86%8A%E6%9C%AC",
+      "notes": "阪急百貨",
+      "status": "candidate"
+    },
+    {
+      "id": "p-02-001-01555a",
+      "name": "阿蘇車站",
+      "regionGroup": "1/16 阿蘇",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 32.9372389,
+      "lng": 131.0802262,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E8%BB%8A%E7%AB%99",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-02-002-c11e19",
+      "name": "Aso Roadside Station",
+      "regionGroup": "1/16 阿蘇",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.9370003,
+      "lng": 131.0808584,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aso+Roadside+Station+%E9%98%BF%E8%98%87",
+      "notes": "必買推薦： 榮獲國際美食獎項的「阿部牧場 ASO MILK」鮮乳與優格、起司蛋糕、濃郁牛奶布丁、阿蘇高菜漬物、熊本熊限定周邊，以及當地手作赤牛便當（現場備有室內榻榻米休息區可坐下來享用）。\n\n營業時間： 09:00–18:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-02-003-2f835b",
+      "name": "菓心なかむら",
+      "regionGroup": "1/16 阿蘇",
+      "category": "購物",
+      "tags": [],
+      "lat": 32.9355629,
+      "lng": 131.0814459,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8F%93%E5%BF%83%E3%81%AA%E3%81%8B%E3%82%80%E3%82%89+%E9%98%BF%E8%98%87",
+      "notes": "必買推薦： 招牌「脆皮泡芙」（シュークリーム）與「焦糖牛奶布丁」，使用阿蘇在地鮮乳製作、價格親民（約 100 多日圓起），另有多款阿蘇主題的和菓子禮盒可當伴手禮。\n\n營業時間： 10:00–18:00（外帶為主）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-02-004-73a48e",
+      "name": "阿蘇卡德利動物樂園",
+      "regionGroup": "1/16 阿蘇",
+      "category": "觀光",
+      "tags": [],
+      "lat": 32.9326097,
+      "lng": 131.0669273,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E5%8D%A1%E5%BE%B7%E5%88%A9%E5%8B%95%E7%89%A9%E6%A8%82%E5%9C%92",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-001-84c2e4",
+      "name": "Green Rich Hotel Kurume",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "飯店",
+      "tags": [],
+      "lat": 33.316498,
+      "lng": 130.5135992,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Green+Rich+Hotel+Kurume+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-002-5a0cd0",
+      "name": "久留米",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.3204732,
+      "lng": 130.5012836,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%95%99%E7%B1%B3",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-003-cb6b29",
+      "name": "唐吉訶德 西鐵久留米店",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.3131492,
+      "lng": 130.5226885,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7+%E8%A5%BF%E9%90%B5%E4%B9%85%E7%95%99%E7%B1%B3%E5%BA%97",
+      "notes": "購物亮點： 常備藥品、美妝保養、零食伴手禮、玩具與日用品品項齊全，適合一次購足。\n\n營業時間： 每日 08:00–01:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-004-333135",
+      "name": "RAIRIA 久留米",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.3126267,
+      "lng": 130.5213398,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=RAIRIA+%E4%B9%85%E7%95%99%E7%B1%B3",
+      "notes": "購物亮點： 集結藥妝、生鮮超市、日系服飾、雜貨與甜點店，帶 5 歲小朋友逛起來很輕鬆。\n\n營業時間： 每日 10:00–21:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-005-76dd86",
+      "name": "Daiei Mutsumon 超市",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.3134872,
+      "lng": 130.5120457,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Daiei+Mutsumon+%E8%B6%85%E5%B8%82+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "Aeon 集團旗下超市\n購物亮點： 生活日用品、熟食便當與九州在地生鮮價格實惠，距離飯店很近。\n\n營業時間： 每日 10:00–21:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-006-0e4202",
+      "name": "久留米 一番街（アーケード商店街）",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.312844,
+      "lng": 130.5177437,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%95%99%E7%B1%B3+%E4%B8%80%E7%95%AA%E8%A1%97%EF%BC%88%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%89",
+      "notes": "有遮雨棚的室內商店街，沿路有在地老店、服飾雜貨與藥妝零售。\n\n散步亮點： 連接飯店商圈與車站，傍晚散步前往用餐或逛街都不必怕雨天或寒風。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-007-3ea037",
+      "name": "youme Town 久留米",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 33.3218803,
+      "lng": 130.5383048,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=youme+Town+%E4%B9%85%E7%95%99%E7%B1%B3",
+      "notes": "久留米規模最大的複合式購物中心，如果想一次逛齊大型服飾品牌、童裝、藥妝、大型超市與兒童遊戲區，這裡是首選。\n\n親子與購物亮點： 空間寬敞明亮，樓層涵蓋大型超市、美食街、日系流行服飾、生活雜貨與兒童友善設施，週日營業至晚間 9 點。\n\n營業時間： 每日 09:30–21:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-008-e097e9",
+      "name": "鶴羽藥妝",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.3117592,
+      "lng": 130.5213803,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E7%BE%BD%E8%97%A5%E5%A6%9D+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "購物亮點： 連鎖規模大、醫藥品與日用品齊全，週六與週日皆有營業。\n\n營業時間： 週一至週五 08:00–21:00，週六及週日 09:00–21:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-009-d3d19c",
+      "name": "太宰府天滿宮",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5213697,
+      "lng": 130.5348239,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BB%BF%E5%AE%AE",
+      "notes": "1. 必看亮點與特色體驗\n表參道與建築美學： 從西鐵「太宰府站」出來就是熱鬧的表參道，沿途除了必吃的現烤梅枝餅（外皮微酥、內餡是熱騰騰的紅豆麻糬）外，還有建築大師隈研吾設計的星巴克太宰府天滿宮表參道店，以數千根交錯的木條打造，非常值得拍照打卡。\n\n御神牛銅像： 境內有多座臥姿的銅牛像，相傳摸摸牛頭會變聰明、摸牛身能保佑健康，是帶 5 歲小朋友互動、拍照最受歡迎的亮點之一。\n\n心字池與太鼓橋： 進入本殿前會經過三座紅色的拱橋，分別象徵「過去、現在、未來」。池水清澈、冬天也能看到水鳥與錦鯉，小朋友走起來很有趣味。\n\n限期「臨時本殿」： 目前御本殿正進行百年一次的大修繕（預計 2026 年後陸續恢復，實際進度依現場為準），修繕期間由建築師藤本壯介操刀設計了屋頂種滿花草與樹木的「臨時本殿」，造型極具現代感與話題性，是這幾年才看得到的獨特風景。\n\n飛梅與早春梅花： 境內種有約 6,000 棵梅樹，1 月中旬造訪時，運氣好已經可以看到部分早開的梅花（特別是本殿前知名的「飛梅」），搭配冬日晴朗空氣非常舒服。\n\n2. 帶 5 歲小孩的順路加碼\n如果您在地圖上看到右側的 「だざいふ遊園地（太宰府遊樂園）」，它就位在天滿宮境內後側，是一座復古小巧的兒童樂園（有小火車、旋轉木馬、空中腳踏車等設施），非常適合讓 5 歲小孩在參拜後稍微放電。\n\n3. 基本參觀資訊\n地址： 4-chōme-7-1 Saifu, Dazaifu, Fukuoka 818-0117 日本\n\n開放時間： 06:00–19:00（免費入園，御守販售與御朱印受理時間較短）\n\n建議停留時間： 約 1.5～2.5 小時（含逛表參道吃梅枝餅）\n\n從久留米前往： 搭乘西鐵電車從「西鐵久留米」往北至「西鐵二日市」轉乘太宰府線，車程約 35 分鐘。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-010-e26b46",
+      "name": "太宰府遊樂園",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5211379,
+      "lng": 130.5368686,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E9%81%8A%E6%A8%82%E5%9C%92",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-011-4a3702",
+      "name": "鳥栖 PREMIUM OUTLETS",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.4064854,
+      "lng": 130.5116369,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E6%A0%96+PREMIUM+OUTLETS",
+      "notes": "從太宰府一帶搭車往南回到「久留米／鳥栖」方向非常順路，單層美式園區好推車、也好逛。\n\n可以一次逛齊 HOKA、Nike、日系童裝與運動品牌，傍晚直接在 Outlet 吃晚餐再回 Green Rich Hotel 久留米（搭計程車或公車約 20 分鐘就到飯店，超省力！）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-012-d17d8e",
+      "name": "3COINS",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.3217507,
+      "lng": 130.5385284,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=3COINS+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "營業時間： 每日 10:00–21:00。\n\n位置與交通： 距離您入住的西鐵久留米站周邊飯店約 10–15 分鐘車程（可搭巴士或計程車前往），很適合排在逛 youme Town 久留米時順道一次採買。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-013-833194",
+      "name": "梅枝餅 かさの家",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5194547,
+      "lng": 130.5334317,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E6%9E%9D%E9%A4%85+%E3%81%8B%E3%81%95%E3%81%AE%E5%AE%B6+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "特色亮點： 外皮烤得微焦酥脆、內餡是細緻不死甜的熱紅豆泥，現場就能買到剛出爐燙手的梅枝餅；帶小孩走累了也很適合進店配抹茶休息。\n\n營業時間： 每日 09:00–18:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-014-f8eed5",
+      "name": "梅枝餅 安武",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5194231,
+      "lng": 130.5327849,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E6%9E%9D%E9%A4%85+%E5%AE%89%E6%AD%A6+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-015-5f065d",
+      "name": "梅枝餅 寺田屋",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5195896,
+      "lng": 130.5341602,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E6%9E%9D%E9%A4%85+%E5%AF%BA%E7%94%B0%E5%B1%8B+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-016-50bdb4",
+      "name": "炸豬排若葉 太宰府店 必吃",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5197058,
+      "lng": 130.5309197,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%82%B8%E8%B1%AC%E6%8E%92%E8%8B%A5%E8%91%89+%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%BA%97",
+      "notes": "福岡知名排隊名店\n\n特色亮點： 主打低溫油炸的厚切炸豬排與招牌「不蓋蓋子豬排丼」，肉質軟嫩多汁、麵衣金黃不油膩，5 歲小朋友對炸豬排與滑蛋丼飯的接受度非常高。\n\n營業時間： 每日 10:00–19:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-017-0bdde1",
+      "name": "海鮮丼 竜宮城",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.519743,
+      "lng": 130.5336801,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E4%B8%BC+%E7%AB%9C%E5%AE%AE%E5%9F%8E+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "近期討論度極高的海鮮丼專門店\n\n特色亮點： 使用九州新鮮漁獲製作的豐盛海鮮丼，擺盤華麗且食材鮮甜，若同行大人想在太宰府吃一頓高品質日式海鮮午餐，這裡非常推薦。\n\n營業時間： 週一、週二、週四至週日 11:00–17:00（週三公休，1/18 週一正常營業）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-018-789632",
+      "name": "暖暮 太宰府站前店",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5197461,
+      "lng": 130.5310682,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9A%96%E6%9A%AE+%E5%A4%AA%E5%AE%B0%E5%BA%9C%E7%AB%99%E5%89%8D%E5%BA%97",
+      "notes": "特色亮點： 曾獲九州拉麵票選第一名，湯頭濃郁順口，點餐時可調整辣醬與麵條軟硬度（給小孩吃可選不辣、偏軟麵條），出站即達非常方便。\n\n營業時間： 每日 10:30–19:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-019-a0eae2",
+      "name": "御神牛",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5195032,
+      "lng": 130.5347151,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%A5%9E%E7%89%9B+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-020-c2a202",
+      "name": "草莓最中·大福 天山 本店 必吃",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5194759,
+      "lng": 130.5324709,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E8%8E%93%E6%9C%80%E4%B8%AD%C2%B7%E5%A4%A7%E7%A6%8F+%E5%A4%A9%E5%B1%B1+%E6%9C%AC%E5%BA%97+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "必吃招牌「甘王草莓大福最中」： 以印有太宰府史蹟鬼瓦圖騰的酥脆「鬼瓦最中」餅殼，夾入一整顆碩大飽滿、多汁香甜的福岡特產甘王草莓，再搭配 Q 彈的麻糬大福與內餡（常見有紅豆、抹茶等口味）。酥脆、軟 Q 與爆汁草莓的層次感非常豐富，拍照起來也相當浮誇吸睛。\n\n季節限定提醒： 甘王草莓大福最中為冬季期間限定商品（約每年 11 月下旬至隔年 3～5 月供應），您 1/18（週一）造訪時剛好正是草莓季最盛產、最好吃的時期！\n\n位置與營業資訊：\n\n地址： 2 Chome-7-12 Saifu, Dazaifu, Fukuoka 818-0117 日本\n\n營業時間： 每日 10:00–17:00（週一正常營業；草莓賣完可能會提早售罄）\n\n預算與付款： 約 1,000 日圓以內；不接受信用卡與電子貨幣，主要以現金或 QR Code 行動支付為主。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-021-88d3cb",
+      "name": "BEAMS JAPAN 太宰府",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5193569,
+      "lng": 130.5324048,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=BEAMS+JAPAN+%E5%A4%AA%E5%AE%B0%E5%BA%9C",
+      "notes": "特別小物",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-022-b661a7",
+      "name": "大砲拉麵 本店",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.3152674,
+      "lng": 130.5256637,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A0%B2%E6%8B%89%E9%BA%B5+%E6%9C%AC%E5%BA%97+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "久留米最具代表性的老字號豚骨拉麵店，湯頭濃郁，平日與假日人潮都不少。\n\n營業時間：每日 10:30 – 21:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-023-d54a20",
+      "name": "武将ラーメン久留米店 拉麵",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.3137999,
+      "lng": 130.521187,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%AD%A6%E5%B0%86%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E4%B9%85%E7%95%99%E7%B1%B3%E5%BA%97+%E6%8B%89%E9%BA%B5",
+      "notes": "營業時間：週二至週四、週日 11:00 – 14:30、18:00 – 22:00；週五至週六 11:00 – 14:30、18:00 – 00:00（週一公休）",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-024-61f19c",
+      "name": "Hiyoshimaru 燒鳥",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.3140371,
+      "lng": 130.5162019,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hiyoshimaru%C2%A0%E7%87%92%E9%B3%A5+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "當地評價很高的燒鳥店，非常適合晚上散步去用餐。\n\n營業時間：週二至週日 17:00 – 00:00（週一公休）",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-025-8fd07e",
+      "name": "wasyoku kumazoe 日式和食",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.3157715,
+      "lng": 130.5050565,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=wasyoku+kumazoe%C2%A0%E6%97%A5%E5%BC%8F%E5%92%8C%E9%A3%9F+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "適合想吃點清淡或家庭聚餐的時候\n\n營業時間：週一至週六 11:30 – 14:30、17:30 – 21:30；週日 11:30 – 14:30、17:30 – 21:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-026-ce2f35",
+      "name": "Ichinoken 日式定食",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.3178818,
+      "lng": 130.5141649,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ichinoken+%E6%97%A5%E5%BC%8F%E5%AE%9A%E9%A3%9F+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "營業時間：週一至週二 11:00 – 15:00；週三至週日 11:00 – 15:00、17:30 – 20:30",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-001-659e81",
+      "name": "福岡機場",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-機場",
+      "tags": [],
+      "lat": 33.5849988,
+      "lng": 130.4490906,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E6%A9%9F%E5%A0%B4",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-002-354992",
+      "name": "博多站",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.5897275,
+      "lng": 130.4207274,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E7%AB%99",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-003-4667aa",
+      "name": "中洲川端車站",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.5944115,
+      "lng": 130.4060654,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2%E5%B7%9D%E7%AB%AF%E8%BB%8A%E7%AB%99+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-004-2e72bd",
+      "name": "皇家花園CANVAS酒店 福岡中洲",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "飯店",
+      "tags": [],
+      "lat": 33.5948042,
+      "lng": 130.4043468,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%87%E5%AE%B6%E8%8A%B1%E5%9C%92CANVAS%E9%85%92%E5%BA%97+%E7%A6%8F%E5%B2%A1%E4%B8%AD%E6%B4%B2",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-005-b16a62",
+      "name": "大濠公園",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5862065,
+      "lng": 130.3764646,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92+%E7%A6%8F%E5%B2%A1",
+      "notes": "環湖步道與湖中小島： 公園中央是一座周長約 2 公里 的廣闊湖泊（昔日福岡城的外護城河），湖面中央有「中之島」等小島以橋樑相連。步道平坦寬敞、人車分道，推娃娃車或讓 5 歲小朋友跑步都非常安全。\n\n兒童遊樂設施（超放電）： 園內設有寬敞的兒童遊戲區，包含溜滑梯、攀爬架、鞦韆等設施，週末常有許多當地家庭帶小孩來玩。\n\n天鵝船／腳踏船： 若天氣好且孩子有興趣，湖邊碼頭有提供腳踏船租借（營業依季節調整，冬季視現場天候與開放時間而定）。\n\n湖畔咖啡與休息： 湖畔的 星巴克大濠公園店（採用綠建築設計、大片落地窗）以及 Royal Garden Cafe 視野極佳，大人可以坐下來喝杯熱飲看湖景，非常愜意。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-006-1e6f92",
+      "name": "星巴克 福岡大濠公園店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5868433,
+      "lng": 130.3781996,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E5%B7%B4%E5%85%8B+%E7%A6%8F%E5%B2%A1%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E5%BA%97",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-007-9a1d7e",
+      "name": "Royal Garden Cafe Ohori Park",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5891816,
+      "lng": 130.3762965,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Royal+Garden+Cafe+Ohori+Park+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-008-755fa6",
+      "name": "西鐵福岡站（天神）",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.5886887,
+      "lng": 130.3999665,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E9%90%B5%E7%A6%8F%E5%B2%A1%E7%AB%99%EF%BC%88%E5%A4%A9%E7%A5%9E%EF%BC%89",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-009-56f3c7",
+      "name": "福岡三越百貨",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.588698,
+      "lng": 130.3999632,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E4%B8%89%E8%B6%8A%E7%99%BE%E8%B2%A8",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-010-651320",
+      "name": "岩田屋 百貨",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.588842,
+      "lng": 130.397425,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E7%94%B0%E5%B1%8B+%E7%99%BE%E8%B2%A8+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-011-64aed3",
+      "name": "天神 SOLARIA PLAZA",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5890853,
+      "lng": 130.3988213,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E+SOLARIA+PLAZA",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-012-99007b",
+      "name": "博多運河城",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5896305,
+      "lng": 130.4109478,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%81%8B%E6%B2%B3%E5%9F%8E",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-013-9e4a6a",
+      "name": "草間彌生黃色大南瓜免費拍照",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5842617,
+      "lng": 130.3794652,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E9%BB%83%E8%89%B2%E5%A4%A7%E5%8D%97%E7%93%9C%E5%85%8D%E8%B2%BB%E6%8B%8D%E7%85%A7+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-014-02a264",
+      "name": "PARCO福岡 新館",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.590828,
+      "lng": 130.3980434,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=PARCO%E7%A6%8F%E5%B2%A1+%E6%96%B0%E9%A4%A8",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-015-1a5b8e",
+      "name": "福岡PARCO",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5907445,
+      "lng": 130.3986652,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1PARCO",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-016-fe46f3",
+      "name": "大濠公園 東側兒童遊樂場",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5885376,
+      "lng": 130.3778914,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92+%E6%9D%B1%E5%81%B4%E5%85%92%E7%AB%A5%E9%81%8A%E6%A8%82%E5%A0%B4+%E7%A6%8F%E5%B2%A1",
+      "notes": "遊樂設施與環境： 備有溜滑梯、鞦韆與公共洗手間，無障礙入口方便推車或帶小孩進出。\n\n開放時間： 24 小時開放（免費）。\n\n評價亮點： 造訪過的家庭旅客稱讚這裡非常適合帶孩子玩樂，是放電的好去處。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-017-5197b7",
+      "name": "大濠公園西側兒童遊戲區（橡子公園）",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5863451,
+      "lng": 130.3742449,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E8%A5%BF%E5%81%B4%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%8D%80%EF%BC%88%E6%A9%A1%E5%AD%90%E5%85%AC%E5%9C%92%EF%BC%89+%E7%A6%8F%E5%B2%A1",
+      "notes": "遊樂設施與環境： 同樣設有溜滑梯、鞦韆、公共洗手間與無障礙入口，安全又整潔。\n\n開放時間： 24 小時開放（免費）。\n\n評價亮點： 旅客提到這裡很適合年幼的孩子安全遊玩，大人也能同時在旁邊的林蔭步道放鬆休息。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-018-a93d03",
+      "name": "HOKA 天神專門店 必去",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5907973,
+      "lng": 130.3975771,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=HOKA+%E5%A4%A9%E7%A5%9E%E5%B0%88%E9%96%80%E5%BA%97+%E5%BF%85%E5%8E%BB",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-019-5b7fd2",
+      "name": "やきにくのバクロ 博多店 燒肉",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 33.5892441,
+      "lng": 130.4121586,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%AE%E3%83%90%E3%82%AF%E3%83%AD+%E5%8D%9A%E5%A4%9A%E5%BA%97+%E7%87%92%E8%82%89",
+      "notes": "官網 WEB 可訂\nhttps://www.bakuro09.com/shop/hakata/\n\n明確標註「子供可（乳児可）」，且備有包廂（個室），非常適合親子放鬆用餐。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-020-a28749",
+      "name": "大東園 離れ 祇園亭 燒肉",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5929612,
+      "lng": 130.4133884,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%9D%B1%E5%9C%92+%E9%9B%A2%E3%82%8C+%E7%A5%87%E5%9C%92%E4%BA%AD+%E7%87%92%E8%82%89+%E7%A6%8F%E5%B2%A1",
+      "notes": "可線上訂位\nhttps://tabelog.com/fukuoka/A4001/A400101/40000138/\n\n多間 2–20 人包廂，環境精緻寬敞；有手擀冷麵與熟食飯類，小孩接受度高。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-021-1dce78",
+      "name": "力飯店 燒肉",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5911972,
+      "lng": 130.4037901,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8A%9B%E9%A3%AF%E5%BA%97+%E7%87%92%E8%82%89+%E7%A6%8F%E5%B2%A1",
+      "notes": "可訂位\nhttps://omakaseje.com/zh-tw/restaurants/td479558?cslpk=B&optx_rd=MG3N8X-2-\n\n12 歲以下孩童可同行（預約時只須算大人套餐數，備註欄告知小孩人數與年齡即可），提供半包廂／包廂（另收費）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-022-953356",
+      "name": "串燒居酒屋 松元",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 33.590885,
+      "lng": 130.405251,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B2%E7%87%92%E5%B1%85%E9%85%92%E5%B1%8B+%E6%9D%BE%E5%85%83+%E7%A6%8F%E5%B2%A1",
+      "notes": "官網可預約\nhttps://tengaramon.jp/yoyaku_tenpo/system/\n\n從您入住的飯店步行即可抵達，氛圍溫暖舒適，並設有半包廂座位，在親子友善度上非常有優勢。\n\n特色料理與評價： 評論特別推薦店內的雞湯、豬肉與雞肉串燒以及雞肉刺身等招牌料理，食材品質穩定；店主與服務人員態度親切，曾有外國旅客帶兩位年幼孩子造訪，店家也樂於協助配合。\n\n營業時間： 週一至週六 18:00–00:00（週日公休，1/19–1/22 期間造訪皆有營業）。\n\n預約與付款： 接受預約且建議事先訂位；支援信用卡與 Rakuten Pay。\n\n環境提醒： 僅提供內用（無外送），不設無障礙入口與座位（若有攜帶推車需特別留意）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-023-7801da",
+      "name": "ひょご鳥 串燒",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5881108,
+      "lng": 130.3902626,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%87%E3%81%94%E9%B3%A5+%E4%B8%B2%E7%87%92+%E7%A6%8F%E5%B2%A1",
+      "notes": "WEB預約\nhttps://www.tablecheck.com/ja/shops/hyogodori-fukuoka/reserve\n\n在地常客非常推崇的實力派燒鳥店，以吧台（Counter）為中心，氣氛輕鬆不拘謹，適合喜歡近距離欣賞師傅烤功的人。\n\n特色料理與評價： 主打精準掌控火候與時間、不過度調味以突顯雞肉原味的烤串，除了經典部位外也有像是炸雞皮碎碗等特色小菜；員工對於不諳日文的外國旅客也相當友善、會引導用餐節奏。\n\n營業時間： 週一至週五 16:00–23:00，週六及週日 15:00–23:00（下午時段就開門，如果想避開晚餐尖峰或早點帶小孩吃飯非常方便）。\n\n預約與付款： 必須／強烈建議事先預約；付款方式支援 PayPay 與 Rakuten Pay（未列信用卡）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-024-475059",
+      "name": "治一郎 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5897908,
+      "lng": 130.4209133,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%BB%E4%B8%80%E9%83%8E+%E7%A6%8F%E5%B2%A1",
+      "notes": "年輪蛋糕, 布丁\n\n源自靜岡的人氣甜點品牌，以極致濕潤、口感軟綿到不需配水也能輕鬆入口的「年輪蛋糕（バウムクーヘン）」聞名，是許多人去日本必買的伴手禮。除了招牌年輪蛋糕外，濃郁綿密的「治一郎布丁」（生菓子、賞味期限約 3 天，需冷藏）以及蛋糕捲也深受歡迎。\n\n\n營業時間： 每日 10:00–21:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-025-b28d56",
+      "name": "治一郎大丸福岡天神 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5887358,
+      "lng": 130.4008577,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%BB%E4%B8%80%E9%83%8E%E5%A4%A7%E4%B8%B8%E7%A6%8F%E5%B2%A1%E5%A4%A9%E7%A5%9E",
+      "notes": "天神商圈的大丸福岡天神店本館 B2F\n\n年輪蛋糕，布丁",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-026-c0a3aa",
+      "name": "門司港車站",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.9451121,
+      "lng": 130.9615522,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E8%BB%8A%E7%AB%99",
+      "notes": "建於 1891 年並於 1914 年改建，是極具代表性的新文藝復興風格木造車站，站前廣場與噴水池非常適合拍照，也是這趟行程的起點。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-027-d17554",
+      "name": "九州鐵道紀念館",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.9431488,
+      "lng": 130.9617938,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E9%90%B5%E9%81%93%E7%B4%80%E5%BF%B5%E9%A4%A8+%E7%A6%8F%E5%B2%A1",
+      "notes": "九州鐵道紀念館（位於門司港車站步行旁）是 5 歲小朋友絕對會愛上的重點行程，展出多台歷史蒸汽火車、臥鋪車廂與早期的電力列車，並配有戶外實感體驗區 迷你鐵道公園 (九州鐵道紀念館)。\n\n營業時間： 每日 09:00–17:00（1/20 週三正常開放）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-028-7e47fa",
+      "name": "門司港懷舊 海峽廣場",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.9457408,
+      "lng": 130.9635371,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E6%87%B7%E8%88%8A+%E6%B5%B7%E5%B3%BD%E5%BB%A3%E5%A0%B4",
+      "notes": "門司港懷舊 海峽廣場 位於港邊，集結了多家餐廳、在地手工藝品與伴手禮店，適合中午在此覓食（像是著名的門司港燒咖哩）或吹吹海風逛街。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-029-5316fc",
+      "name": "藍翼橋",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.9478705,
+      "lng": 130.9627873,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E8%97%8D%E7%BF%BC%E6%A9%8B+%E7%A6%8F%E5%B2%A1",
+      "notes": "藍翼橋 是橫跨港口的步行者專用開啟橋，全天 24 小時開放，可以散步欣賞關門海峽風景，也是門司港的經典打卡點。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-030-8e691b",
+      "name": "門司港懷舊展望室",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.9484054,
+      "lng": 130.9641174,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E6%87%B7%E8%88%8A%E5%B1%95%E6%9C%9B%E5%AE%A4",
+      "notes": "門司港懷舊展望室 位於高樓 31 樓，可以俯瞰整個關門海峽與門司港懷舊區街景，室內另設有咖啡廳，適合當作避寒休息點。\n\n營業時間： 每日 10:00–22:00。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-031-3092da",
+      "name": "小倉站",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [],
+      "lat": 33.8869679,
+      "lng": 130.8825758,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E7%AB%99",
+      "notes": "Kokura Station（小倉站）是您從門司港搭 JR 折返的中轉大站，也是傍晚搭車返回福岡博多站的主要交通樞紐。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-032-9602f5",
+      "name": "小倉城",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.8844357,
+      "lng": 130.8742541,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E5%9F%8E",
+      "notes": "小倉城 為重建的 17 世紀城堡，園區內包含庭園、民俗博物館以及松本清張紀念館，空間開闊好走。\n\n營業時間： 每日 09:00–19:00（1/20 週三正常開放）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-033-15856a",
+      "name": "旦過市場",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.8813113,
+      "lng": 130.8794631,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%97%A6%E9%81%8E%E5%B8%82%E5%A0%B4+%E7%A6%8F%E5%B2%A1",
+      "notes": "Tanga Ichiba（旦過市場）位在小倉站南側步行圈內，是充滿在地生活感的傳統市場，可以順道逛逛體驗小倉在地氛圍。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-034-4dffce",
+      "name": "八幡（福岡）皿倉山夜景備選",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [
+        "備選"
+      ],
+      "lat": 33.8692163,
+      "lng": 130.7953985,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%B9%A1%EF%BC%88%E7%A6%8F%E5%B2%A1%EF%BC%89",
+      "notes": "",
+      "status": "backup"
+    },
+    {
+      "id": "p-04-035-e30109",
+      "name": "皿倉山纜車 山麓站 皿倉山夜景備選",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "交通-車站",
+      "tags": [
+        "備選"
+      ],
+      "lat": 33.8566786,
+      "lng": 130.7964484,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%BF%E5%80%89%E5%B1%B1%E7%BA%9C%E8%BB%8A+%E5%B1%B1%E9%BA%93%E7%AB%99+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "backup"
+    },
+    {
+      "id": "p-04-036-cd9f25",
+      "name": "皿倉山展望台 備選",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [
+        "備選"
+      ],
+      "lat": 33.8467326,
+      "lng": 130.7968029,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%BF%E5%80%89%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "backup"
+    },
+    {
+      "id": "p-04-037-3d1326",
+      "name": "門司港在地啤酒工房",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.9485798,
+      "lng": 130.9628624,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E5%9C%A8%E5%9C%B0%E5%95%A4%E9%85%92%E5%B7%A5%E6%88%BF",
+      "notes": "一間氣氛輕鬆的精釀啤酒餐廳，除了自釀啤酒外，也提供披薩、義大利麵與肉魚料理，很適合家庭或朋友一起分享餐點。\n\n營業時間：週一至週四 11:00 – 21:00；週五至週日 11:00 – 22:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-038-d90ec9",
+      "name": "海鮮處 壽司 海人",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.9460034,
+      "lng": 130.9649652,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E8%99%95+%E5%A3%BD%E5%8F%B8+%E6%B5%B7%E4%BA%BA+%E7%A6%8F%E5%B2%A1",
+      "notes": "主打門司港當地的海鮮與壽司料理，適合想吃生魚片或日式正餐的行程。\n\n營業時間：週一、二、四至日 11:00 – 14:30、17:00 – 20:45（週三公休）",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-039-797374",
+      "name": "Princess Phi Phi 燒咖喱 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃",
+        "親子友善"
+      ],
+      "lat": 33.945513,
+      "lng": 130.961044,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Princess+Phi+Phi+%E7%87%92%E5%92%96%E5%96%B1+%E7%A6%8F%E5%B2%A1",
+      "notes": "特色餐點：結合泰式香料元素的烤咖哩，風味與一般日式燒咖哩不同。\n\n親子友善點：有專為小朋友設計的兒童咖哩套餐（おこさまカレー），口味不辣且附果汁汽水，非常方便；位於一樓，不用爬樓梯。\n\n小提醒：假日午餐排隊人潮較多，且店內座位不算寬敞，建議提早或避開 12:00–13:00 尖峰時段。\n\n營業時間：週一 11:00 – 15:30；週二至週日 11:00 – 20:30",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-040-924c82",
+      "name": "伽哩本舖門司港RETORO店 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃",
+        "親子友善"
+      ],
+      "lat": 33.9459954,
+      "lng": 130.9616205,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BC%BD%E5%93%A9%E6%9C%AC%E8%88%96%E9%96%80%E5%8F%B8%E6%B8%AFRETORO%E5%BA%97",
+      "notes": "親子友善點：採用電子平板點餐（支援繁體中文），可以自由客製化飯量大小（S/M/L）與辣度（可選甜味/不辣），很適合依孩子的食量調整，也能一邊吃飯一邊看關門海峽風景。\n\n小提醒：店面在二樓需要走樓梯上去，若有推嬰兒車會比較不方便。\n\n營業時間：每日 11:00 – 20:00",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-041-a41ffd",
+      "name": "焗烤咖哩飯 BEAR FRUITS 本店 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃",
+        "親子友善"
+      ],
+      "lat": 33.9455425,
+      "lng": 130.9610642,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%84%97%E7%83%A4%E5%92%96%E5%93%A9%E9%A3%AF+BEAR+FRUITS+%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1",
+      "notes": "特色餐點：主打濃郁起司與牛肉搭配米飯的焗烤燒咖哩。\n\n親子友善點：位於一樓進出方便，店員會主動提供兒童餐具；招牌是濃郁的起司與半熟蛋燒咖哩，空間明亮現代，整體用餐氛圍對親子很友善。\n\n小提醒：原味燒咖哩帶有微辣至中辣的香料味，如果孩子完全不吃辣，建議點餐時先向店員確認或搭配起司拌飯吃。\n\n營業時間：週一至週四、週日 11:00 – 20:30；週五至週六 11:00 – 21:30",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-042-cc321e",
+      "name": "天神Kyara公園KiddyLand 福岡Parco店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5910109,
+      "lng": 130.398394,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9EKyara%E5%85%AC%E5%9C%92KiddyLand+%E7%A6%8F%E5%B2%A1Parco%E5%BA%97",
+      "notes": "福岡天神一帶非常受歡迎的大型角色IP與動漫雜貨旗艦區，位於福岡PARCO本館 8 樓，直接與地下鐵天神站相連，交通相當方便。\n\n主要角色與專櫃：除了 Kiddy Land 本店販售的各式卡通生活雜貨、文具、玩偶與扭蛋外，同一樓層/區域也集結了 吉伊卡哇（Chiikawa Land 福岡パルコ店）、史努比（Snoopy Town Shop）、拉拉熊（Rilakkuma Store）、米飛兔（miffy style） 等人氣專賣店，也經常有 三麗鷗（Sanrio） 等期間限定合作商品。\n\n同樓層與周邊順逛：8 樓另有 animate（安利美特） 動漫專賣店；往下逛 7 樓還有 航海王草帽商店（ONE PIECE 麦わらストア） 與 蠟筆小新官方商店，B1 則有 迪士尼商店（Disney Store），很適合排在同一趟購物行程中。\n\n營業時間：每日 10:00 – 20:30（建議留意與福岡PARCO館內同步的公休或特別營業時間）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-043-bf4332",
+      "name": "Mina 天神",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5927599,
+      "lng": 130.3985129,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mina+%E5%A4%A9%E7%A5%9E",
+      "notes": "館內特色與主力店鋪：這棟多層樓商場集結了服飾、生活雜貨、手作材料、美食以及頂樓的五人制足球場。館內進駐了許多台灣旅客愛逛的日系大型品牌，例如 UNIQLO（優衣庫）、GU、LOFT（生活雜貨與文具）、Bookoff 等，一站就能買齊日常服飾與特色小物。\n\n營業時間：每日 10:00 – 20:00（部分樓層或餐飲店鋪營業時間可能略有不同）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-044-3e0e10",
+      "name": "Fuk Coffee 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5908169,
+      "lng": 130.4127872,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fuk+Coffee+%E7%A6%8F%E5%B2%A1",
+      "notes": "昭和布丁＋香草冰淇淋（FUKプリン）：店內絕對的第一名招牌。單點布丁約 ¥550，強烈建議加點一球香草冰淇淋（+¥120）。布丁屬於日系紮實帶 Q 彈的「硬布丁」口感，份量不小、蛋奶香濃郁，焦糖醬帶有大人感的微苦尾韻；搭配融化的香草冰淇淋一起吃，層次感非常剛好。\n\n美式咖啡（Americano） / 拿鐵（Latte）：冰美式約 ¥550，口感清爽且帶點微微果酸，不會苦澀，剛好可以平衡布丁的甜度；若偏好奶香，可以點熱拿鐵（有機會看到可愛的飛機拉花），另外外帶杯身上店員常會手繪小插圖，很有特色。\n\n特色特調與季節限定：除了基本款義式咖啡，店內也有 Espresso Tonic / Ginger 等創意特調，以及不定期推出的限定口味（例如黑芝麻拿鐵、限定口味布丁等）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-045-6ba1a5",
+      "name": "BIC CAMERA 天神1號館",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5875219,
+      "lng": 130.4007108,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=BIC+CAMERA+%E5%A4%A9%E7%A5%9E1%E8%99%9F%E9%A4%A8",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-046-50b61f",
+      "name": "Yodobashi Camera Multimedia Hakata",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5883051,
+      "lng": 130.4216938,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Yodobashi+Camera+Multimedia+Hakata+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-047-cd8390",
+      "name": "petit main博多店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5899688,
+      "lng": 130.4206416,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=petit+main%E5%8D%9A%E5%A4%9A%E5%BA%97",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-048-613a5f",
+      "name": "小倉かまぼこ 百年魚漿專賣店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.8814804,
+      "lng": 130.8795204,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93%C2%A0%E7%99%BE%E5%B9%B4%E9%AD%9A%E6%BC%BF%E5%B0%88%E8%B3%A3%E5%BA%97",
+      "notes": "必買市場名物 カナッペ（Kanappe），用魚漿包入洋蔥、紅蘿蔔等蔬菜油炸，外酥內鮮甜，很適合邊走邊吃。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-049-772b73",
+      "name": "炸雞排丼 黑兵衛",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 33.8805229,
+      "lng": 130.8795137,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%82%B8%E9%9B%9E%E6%8E%92%E4%B8%BC+%E9%BB%91%E5%85%B5%E8%A1%9B+%E7%A6%8F%E5%B2%A1",
+      "notes": "由老字號雞肉專賣店「かしわ屋くろせ」經營。招牌炸雞親子丼把現炸酥脆的雞排淋上滑蛋與秘製醬汁，CP 值極高；隔壁的黑瀨商店也能順便外帶串燒和炸雞",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-050-f95ecc",
+      "name": "岩田屋餅菓子店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.8808773,
+      "lng": 130.8794634,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E7%94%B0%E5%B1%8B%E9%A4%85%E8%8F%93%E5%AD%90%E5%BA%97+%E7%A6%8F%E5%B2%A1",
+      "notes": "傳統日式和菓子店，最搶手的是栗子大福（有包整顆栗子與栗子泥兩種），太晚去容易賣完，建議上午前往。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-051-4d641c",
+      "name": "飯糰Gorichan Tenjin",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.585977,
+      "lng": 130.4043368,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A3%AF%E7%B3%B0Gorichan+Tenjin+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-052-625ae8",
+      "name": "拉麵 渡邊通店",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5869128,
+      "lng": 130.4059225,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8B%89%E9%BA%B5+%E6%B8%A1%E9%82%8A%E9%80%9A%E5%BA%97+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    }
+  ]
+}
