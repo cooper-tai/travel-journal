@@ -109,7 +109,7 @@ export const HeroComicIllustration: React.FC = () => (
       <path d="M18 25 L12 34 L28 25" fill="#FFFDF9" stroke="#1E1B18" strokeWidth="2" strokeLinejoin="round" />
       <line x1="19" y1="25" x2="27" y2="25" stroke="#FFFDF9" strokeWidth="3" />
       <text x="42" y="17" textAnchor="middle" fontSize="11" fontWeight="700" fill="#D94E34">
-        出発進行！
+        出發進行！
       </text>
     </g>
   </svg>

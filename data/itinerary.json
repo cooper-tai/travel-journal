@@ -66,9 +66,9 @@
           "period": "早上",
           "time": "09:57 - 11:22",
           "type": "train",
-          "title": "特急あそぼーい！1号（熊本 → 阿蘇）",
+          "title": "特急阿蘇男孩號 1號（熊本 → 阿蘇）",
           "bookingId": "train-asoboy-outbound",
-          "notes": "1号車 1番ABD 全景展望席"
+          "notes": "1號車 1排 ABD 全景展望席"
         },
         {
           "period": "中午",
@@ -90,9 +90,9 @@
           "period": "傍晚",
           "time": "15:56 - 17:08",
           "type": "train",
-          "title": "特急あそぼーい！4号（阿蘇 → 熊本）",
+          "title": "特急阿蘇男孩號 4號（阿蘇 → 熊本）",
           "bookingId": "train-asoboy-inbound",
-          "notes": "4号車 9番A 10番CD"
+          "notes": "4號車 9排 A・10排 CD"
         },
         {
           "period": "晚上",

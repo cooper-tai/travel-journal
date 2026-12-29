@@ -46,7 +46,7 @@ export function App() {
               <h1 className="text-2xl md:text-3xl font-bold text-[#1E1B18] tracking-tight leading-tight">
                 熊本・久留米・福岡
                 <span className="block text-lg md:text-xl text-[#D94E34] mt-0.5">
-                  冬日九州旅のしおり
+                  冬日九州旅行手冊
                 </span>
               </h1>
               <p className="text-xs text-[#57534E]">

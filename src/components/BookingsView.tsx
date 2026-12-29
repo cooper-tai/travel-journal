@@ -100,7 +100,7 @@ export const BookingsView: React.FC<Props> = ({ bookings, places }) => {
           <span className="w-8 h-8 rounded-lg bg-[#FEF3C7] border-2 border-[#1E1B18] flex items-center justify-center">
             <Train className="w-4 h-4" aria-hidden="true" />
           </span>
-          JR 九州特急・阿蘇男孩號（あそぼーい！）
+          JR 九州特急・阿蘇男孩號
         </h2>
 
         <div className="grid gap-3 md:grid-cols-2">
@@ -108,7 +108,7 @@ export const BookingsView: React.FC<Props> = ({ bookings, places }) => {
             <div key={t.id} className="comic-panel p-4 bg-[#FFFDF9]">
               <div className="flex items-center justify-between gap-2 mb-2">
                 <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#F4B942] border-2 border-[#1E1B18]">
-                  {t.direction === 'outbound' ? '去程 ゆき' : '回程 かえり'} · {t.date}
+                  {t.direction === 'outbound' ? '去程' : '回程'} · {t.date}
                 </span>
                 <span className="text-xs font-bold text-[#2D6A4F]">{t.seatClass}</span>
               </div>

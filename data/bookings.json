@@ -54,7 +54,7 @@
     {
       "id": "train-asoboy-outbound",
       "reservationNumber": "",
-      "trainName": "特急あそぼーい！（パノラマ）1号",
+      "trainName": "特急阿蘇男孩號（全景展望）1號",
       "date": "2027-01-16",
       "direction": "outbound",
       "departure": {
@@ -66,8 +66,8 @@
         "time": "11:22"
       },
       "seatClass": "禁煙席 指定席",
-      "seats": "1号車 1番ABD",
-      "passengers": "大人2人 小児1人",
+      "seats": "1號車 1排 ABD",
+      "passengers": "大人 2 人・兒童 1 人",
       "totalFareJpy": 15400,
       "paymentMethod": "",
       "bookedAt": "2026-12-16",
@@ -76,7 +76,7 @@
     {
       "id": "train-asoboy-inbound",
       "reservationNumber": "",
-      "trainName": "特急あそぼーい！（パノラマ）4号",
+      "trainName": "特急阿蘇男孩號（全景展望）4號",
       "date": "2027-01-16",
       "direction": "inbound",
       "departure": {
@@ -88,8 +88,8 @@
         "time": "17:08"
       },
       "seatClass": "禁煙席 指定席",
-      "seats": "4号車 9番A 10番CD",
-      "passengers": "大人2人 小児1人",
+      "seats": "4號車 9排 A・10排 CD",
+      "passengers": "大人 2 人・兒童 1 人",
       "totalFareJpy": 15400,
       "paymentMethod": "",
       "bookedAt": "2026-12-16",
