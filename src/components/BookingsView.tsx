@@ -219,12 +219,25 @@ export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => 
 
       {/* Coupons */}
       <div>
-        <h2 className="text-lg font-bold mb-3 flex items-center gap-2">
-          <span className="w-8 h-8 rounded-lg bg-[#FFE4E6] border-2 border-[#1E1B18] flex items-center justify-center">
-            <Tag className="w-4 h-4" aria-hidden="true" />
-          </span>
-          購物免稅優惠券（{coupons.coupons.length} 張）
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h2 className="text-lg font-bold flex items-center gap-2">
+            <span className="w-8 h-8 rounded-lg bg-[#FFE4E6] border-2 border-[#1E1B18] flex items-center justify-center">
+              <Tag className="w-4 h-4" aria-hidden="true" />
+            </span>
+            購物免稅優惠券（{coupons.coupons.length} 張）
+          </h2>
+          {coupons.sourceUrl && (
+            <a
+              href={coupons.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="comic-btn px-3 py-1.5 bg-white hover:bg-[#FFF8EB] text-xs font-bold inline-flex items-center gap-1.5"
+            >
+              備用優惠券資料夾（Google Drive）
+              <ExternalLink className="w-3.5 h-3.5 text-[#D94E34]" aria-hidden="true" />
+            </a>
+          )}
+        </div>
 
         <div className="flex gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2">
           {['全部', ...coupons.categories].map((cat) => (

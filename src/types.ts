@@ -142,6 +142,7 @@ export interface CouponItem {
 export interface CouponsData {
   version: string;
   updatedAt: string;
+  sourceUrl?: string;
   categories: string[];
   coupons: CouponItem[];
 }
