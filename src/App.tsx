@@ -1,30 +1,41 @@
 import React, { useState } from 'react';
-import { CalendarDays, Ticket, Map as MapIcon, BookOpen } from 'lucide-react';
+import { CalendarDays, Ticket, ClipboardCheck, Map as MapIcon, BookOpen } from 'lucide-react';
 import itineraryRaw from '../data/itinerary.json';
 import bookingsRaw from '../data/bookings.json';
 import placesRaw from '../data/places.json';
 import referencesRaw from '../data/references.json';
 import couponsRaw from '../data/coupons.json';
-import type { ItineraryData, BookingsData, PlacesData, ReferencesData, CouponsData } from './types';
+import checklistRaw from '../data/checklist.json';
+import type {
+  ItineraryData,
+  BookingsData,
+  PlacesData,
+  ReferencesData,
+  CouponsData,
+  ChecklistData,
+} from './types';
 import { HeroComicIllustration } from './components/ComicIllustrations';
 import { ItineraryView } from './components/ItineraryView';
 import { BookingsView } from './components/BookingsView';
+import { ChecklistView } from './components/ChecklistView';
 import { ExploreMapView } from './components/ExploreMapView';
 import { ReferencesView } from './components/ReferencesView';
 
-type NavTab = 'itinerary' | 'bookings' | 'map' | 'references';
+type NavTab = 'itinerary' | 'bookings' | 'checklist' | 'map' | 'references';
 
 const itinerary = itineraryRaw as ItineraryData;
 const bookings = bookingsRaw as BookingsData;
 const places = placesRaw as PlacesData;
 const references = referencesRaw as ReferencesData;
 const coupons = couponsRaw as CouponsData;
+const checklist = checklistRaw as ChecklistData;
 
-const navItems: { id: NavTab; label: string; icon: React.ReactNode }[] = [
-  { id: 'itinerary', label: '每日行程', icon: <CalendarDays className="w-5 h-5" aria-hidden="true" /> },
-  { id: 'bookings', label: '票券優惠', icon: <Ticket className="w-5 h-5" aria-hidden="true" /> },
-  { id: 'map', label: '探索地圖', icon: <MapIcon className="w-5 h-5" aria-hidden="true" /> },
-  { id: 'references', label: '靈感庫', icon: <BookOpen className="w-5 h-5" aria-hidden="true" /> },
+const navItems: { id: NavTab; label: string; shortLabel: string; icon: React.ReactNode }[] = [
+  { id: 'itinerary', label: '每日行程', shortLabel: '行程', icon: <CalendarDays className="w-5 h-5" aria-hidden="true" /> },
+  { id: 'bookings', label: '票券優惠', shortLabel: '票券', icon: <Ticket className="w-5 h-5" aria-hidden="true" /> },
+  { id: 'checklist', label: '行前準備', shortLabel: '行前', icon: <ClipboardCheck className="w-5 h-5" aria-hidden="true" /> },
+  { id: 'map', label: '探索地圖', shortLabel: '地圖', icon: <MapIcon className="w-5 h-5" aria-hidden="true" /> },
+  { id: 'references', label: '靈感庫', shortLabel: '靈感', icon: <BookOpen className="w-5 h-5" aria-hidden="true" /> },
 ];
 
 export function App() {
@@ -90,6 +101,7 @@ export function App() {
           <ItineraryView itinerary={itinerary} places={places} bookings={bookings} />
         )}
         {activeTab === 'bookings' && <BookingsView bookings={bookings} places={places} coupons={coupons} />}
+        {activeTab === 'checklist' && <ChecklistView checklist={checklist} />}
         {activeTab === 'map' && <ExploreMapView places={places} />}
         {activeTab === 'references' && <ReferencesView references={references} />}
       </main>
@@ -105,7 +117,7 @@ export function App() {
         aria-label="主要功能導覽（手機版）"
         className="md:hidden fixed bottom-0 inset-x-0 z-50 bg-[#FFFDF9]/95 backdrop-blur border-t-[2.5px] border-[#1E1B18] px-2 py-1.5"
       >
-        <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">
+        <div className="grid grid-cols-5 gap-1 max-w-md mx-auto">
           {navItems.map((item) => {
             const active = activeTab === item.id;
             return (
@@ -121,7 +133,7 @@ export function App() {
                 }`}
               >
                 {item.icon}
-                <span className="mt-0.5">{item.label}</span>
+                <span className="mt-0.5">{item.shortLabel}</span>
               </button>
             );
           })}

@@ -146,3 +146,21 @@ export interface CouponsData {
   categories: string[];
   coupons: CouponItem[];
 }
+
+export interface ChecklistItem {
+  id: string;
+  label: string;
+  note?: string;
+}
+
+export interface ChecklistGroup {
+  id: string;
+  title: string;
+  items: ChecklistItem[];
+}
+
+export interface ChecklistData {
+  version: string;
+  updatedAt: string;
+  groups: ChecklistGroup[];
+}

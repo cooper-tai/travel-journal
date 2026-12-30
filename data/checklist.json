@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T16:10:00+08:00",
+  "groups": [
+    {
+      "id": "grp-essentials",
+      "title": "出門必帶隨身物品",
+      "items": [
+        { "id": "chk-phone", "label": "手機", "note": "確認已開啟國際漫遊／安裝好 eSIM" },
+        { "id": "chk-wallet", "label": "錢包（信用卡＋日圓現金）", "note": "含感應式 Visa 卡（熊本巴士用）與足夠日圓零錢" },
+        { "id": "chk-keys", "label": "家裡／車子鑰匙" },
+        { "id": "chk-powerbank", "label": "行動電源", "note": "務必隨身帶上飛機，不可託運！" },
+        { "id": "chk-cables", "label": "充電線＆轉接頭／豆腐頭", "note": "手機、手錶、行動電源線材" },
+        { "id": "chk-passport", "label": "護照（大人 2 本＋兒童 1 本）", "note": "確認效期 6 個月以上；免稅購物需實體護照" }
+      ]
+    },
+    {
+      "id": "grp-docs",
+      "title": "證件與線上申報",
+      "items": [
+        { "id": "chk-vjw", "label": "Visit Japan Web（VJW）填寫與截圖", "note": "完成入境審查＋海關申報（大人 2 位＋兒童 1 位），QR Code 截圖備份" },
+        { "id": "chk-bookings", "label": "私人訂位代號備忘錄", "note": "機票 PNR、阿蘇男孩號預約番號、大東園訂位番號存手機備忘錄" },
+        { "id": "chk-insurance", "label": "海外旅遊平安險＋不便險", "note": "1 月冬季留意班機延誤與海外醫療保障" }
+      ]
+    },
+    {
+      "id": "grp-transit",
+      "title": "日本交通與支付工具",
+      "items": [
+        { "id": "chk-esim", "label": "日本 eSIM / SIM 卡", "note": "出發前先設定好，落地即可連網" },
+        { "id": "chk-suica", "label": "手機 Suica / ICOCA 儲值", "note": "福岡地鐵、西鐵、太宰府與超商使用（註：熊本巴士不適用）" },
+        { "id": "chk-coupons", "label": "確認「票券優惠」頁內優惠券與備用連結", "note": "Bic Camera、藥妝、大丸、Alpen、Snow Peak" }
+      ]
+    },
+    {
+      "id": "grp-family",
+      "title": "1 月冬季與 5 歲親子裝備",
+      "items": [
+        { "id": "chk-coat", "label": "防風保暖外套、發熱衣、毛帽／手套", "note": "1 月阿蘇火山與門司港海風較冷，建議洋蔥式穿搭" },
+        { "id": "chk-meds", "label": "兒童＆成人常備藥品", "note": "退燒、感冒、腸胃、暈車藥、OK 繃、保濕乳液／護唇膏" },
+        { "id": "chk-ecobag", "label": "輕便折疊購物袋", "note": "藥妝與伴手禮採買必備" },
+        { "id": "chk-kids-fun", "label": "小孩安撫小物／耳機", "note": "搭飛機與阿蘇男孩號車程打發時間" }
+      ]
+    },
+    {
+      "id": "grp-48h",
+      "title": "出發前 48 小時最後確認",
+      "items": [
+        { "id": "chk-checkin", "label": "中華航空 CI194 線上報到", "note": "起飛前 48 小時開放，確認選位" },
+        { "id": "chk-weather", "label": "確認熊本、阿蘇、福岡天氣預報", "note": "留意 1/16 阿蘇山區氣溫與是否下雪" }
+      ]
+    }
+  ]
+}
