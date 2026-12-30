@@ -122,6 +122,9 @@ export const ItineraryView: React.FC<Props> = ({ itinerary, places, bookings }) 
           {currentDay.slots.map((slot, idx) => {
             const style = slotBadgeStyle[slot.type] || slotBadgeStyle.spot;
             const linkedPlace = slot.placeId ? placeMap.get(slot.placeId) : undefined;
+            const backupPlaces = (slot.backupPlaceIds ?? [])
+              .map((id) => placeMap.get(id))
+              .filter((p): p is Place => Boolean(p && p.mapUrl));
             const isKidsFriendly = linkedPlace?.tags.includes('親子友善');
             const isMustEat = linkedPlace?.tags.includes('必吃');
 
@@ -171,17 +174,31 @@ export const ItineraryView: React.FC<Props> = ({ itinerary, places, bookings }) 
                     </p>
                   )}
 
-                  {linkedPlace?.mapUrl && (
-                    <div className="mt-2.5 pt-2 border-t border-dashed border-[#1E1B18]/15 flex justify-end">
-                      <a
-                        href={linkedPlace.mapUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="comic-btn px-3 py-1.5 bg-[#FAF7F2] hover:bg-[#F4B942]/30 text-xs font-bold inline-flex items-center gap-1.5"
-                      >
-                        <MapPin className="w-3.5 h-3.5 text-[#D94E34]" aria-hidden="true" />
-                        開啟 Google Maps
-                      </a>
+                  {(linkedPlace?.mapUrl || backupPlaces.length > 0) && (
+                    <div className="mt-2.5 pt-2 border-t border-dashed border-[#1E1B18]/15 flex flex-wrap justify-end gap-2">
+                      {backupPlaces.map((bp) => (
+                        <a
+                          key={bp.id}
+                          href={bp.mapUrl!}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="comic-btn px-3 py-1.5 bg-[#FFF8EB] hover:bg-[#F4B942]/30 text-xs font-bold inline-flex items-center gap-1.5"
+                        >
+                          <MapPin className="w-3.5 h-3.5 text-[#57534E]" aria-hidden="true" />
+                          備選：{bp.name}
+                        </a>
+                      ))}
+                      {linkedPlace?.mapUrl && (
+                        <a
+                          href={linkedPlace.mapUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="comic-btn px-3 py-1.5 bg-[#FAF7F2] hover:bg-[#F4B942]/30 text-xs font-bold inline-flex items-center gap-1.5"
+                        >
+                          <MapPin className="w-3.5 h-3.5 text-[#D94E34]" aria-hidden="true" />
+                          開啟 Google Maps
+                        </a>
+                      )}
                     </div>
                   )}
                 </div>

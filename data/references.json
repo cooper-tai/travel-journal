@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "updatedAt": "2026-12-29T09:46:00+08:00",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-30T10:11:00+08:00",
   "sourceTitle": "2027福岡參考資料",
   "dedupeNote": "後續進版時，若 url 已存在且 parsed == true（或 parseStatus == 'parsed'），將自動略過不重複剖析。",
   "categories": [
@@ -724,6 +724,57 @@
         {
           "name": "博多かわっこ 福岡大名店（一皮入魂）",
           "area": "福岡-大名"
+        }
+      ]
+    },
+    {
+      "id": "ref-021",
+      "platform": "threads",
+      "url": "https://www.threads.com/share/Gy2Pmh5Y9",
+      "parsed": true,
+      "parseStatus": "parsed",
+      "parsedAt": "2026-12-30T10:10:30+08:00",
+      "category": "美食攻略與清單",
+      "region": "福岡-天神",
+      "tags": [
+        "天神地下街",
+        "室內逛街",
+        "甜點伴手禮",
+        "雨雪備案"
+      ],
+      "title": "福岡天神地下街完整攻略｜下雪天也能瘋逛",
+      "author": "@yexs118",
+      "summary": "介紹全長約 590 公尺的天神地下街（1～12 番街，約 150 間店鋪），全室內不受雨雪影響，連通福岡 PARCO、SOLARIA、mina 天神、岩田屋、三越、大丸與 ONE FUKUOKA BLDG.；整理必吃美食（加辺屋、えん、BOUL'ANGE 等）、甜點（BAKE 起司塔、RINGO 蘋果派、芋屋金次郎、伊都きんぐ草莓大福）與伴手禮（PRESS BUTTER SAND、ふくや明太子等）。",
+      "extractedPlaces": [
+        {
+          "name": "天神地下街",
+          "area": "福岡-天神"
+        },
+        {
+          "name": "BAKE CHEESE TART",
+          "area": "東4番街"
+        },
+        {
+          "name": "RINGO 蘋果派",
+          "area": "西4番街"
+        },
+        {
+          "name": "伊都きんぐ 草莓大福",
+          "area": "東11番街"
+        },
+        {
+          "name": "PRESS BUTTER SAND",
+          "area": "東7番街"
+        },
+        {
+          "name": "BOUL'ANGE",
+          "area": "12番街"
+        },
+        {
+          "name": "福岡 PARCO"
+        },
+        {
+          "name": "mina 天神"
         }
       ]
     }

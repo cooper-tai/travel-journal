@@ -78,6 +78,7 @@ export interface ItinerarySlot {
   type: 'flight' | 'train' | 'transit' | 'spot' | 'food' | 'hotel' | 'backup';
   title: string;
   placeId?: string;
+  backupPlaceIds?: string[];
   bookingId?: string;
   notes?: string;
 }

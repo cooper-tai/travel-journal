@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "updatedAt": "2026-12-29T11:00:00+08:00",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-30T10:10:00+08:00",
   "source": {
     "myMapsId": "1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE",
     "myMapsUrl": "https://www.google.com/maps/d/viewer?mid=1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE"
@@ -24,7 +24,7 @@
     {
       "id": "day-group-4",
       "title": "1/19 - 1/23 福岡",
-      "count": 52
+      "count": 55
     }
   ],
   "places": [
@@ -520,7 +520,7 @@
       "tags": [],
       "lat": 33.312844,
       "lng": 130.5177437,
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%95%99%E7%B1%B3+%E4%B8%80%E7%95%AA%E8%A1%97%EF%BC%88%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%89",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%95%99%E7%B1%B3+%E4%B8%80%E7%95%AA%E8%A1%97%EF%BC%88%E6%8B%B1%E5%BB%8A%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%89",
       "notes": "有遮雨棚的室內商店街，沿路有在地老店、服飾雜貨與藥妝零售。\n\n散步亮點： 連接飯店商圈與車站，傍晚散步前往用餐或逛街都不必怕雨天或寒風。",
       "status": "candidate"
     },
@@ -1418,6 +1418,44 @@
       "lat": 33.5869128,
       "lng": 130.4059225,
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8B%89%E9%BA%B5+%E6%B8%A1%E9%82%8A%E9%80%9A%E5%BA%97+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-053-16d4f0",
+      "name": "The Full Full 麵包與紅酒 必吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [
+        "必吃"
+      ],
+      "lat": 33.5922368,
+      "lng": 130.3972642,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=The+Full+Full%C2%A0%E9%BA%B5%E5%8C%85%E8%88%87%E7%B4%85%E9%85%92+%E7%A6%8F%E5%B2%A1",
+      "notes": "No.1 就是明太法國。法國麵包剖開，中間塞明太子奶油再烤，邊緣烤到焦香。咬下去外皮硬脆，明太子奶油鹹香、滲進麵包裡，很涮嘴。\n\n營業時間：10:00～20:00（2026 年 3 月店門口看板）\n餐點時段 Food Time：週一～五 17:00～19:30（L.O.）；週六日、假日 12:00～19:30（L.O.）\n公休：每週二",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-054-a5ec17",
+      "name": "雜貨店 salut!",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5919529,
+      "lng": 130.3986752,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9B%9C%E8%B2%A8%E5%BA%97+salut%21+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-055-0657f0",
+      "name": "Flying Tiger Copenhagen 福岡天神店 日式雜貨",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5850069,
+      "lng": 130.3946935,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Flying+Tiger+Copenhagen+%E7%A6%8F%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97+%E6%97%A5%E5%BC%8F%E9%9B%9C%E8%B2%A8",
       "notes": "",
       "status": "candidate"
     }
