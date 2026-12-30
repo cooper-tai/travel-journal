@@ -1,6 +1,9 @@
 import React, { useState, useRef } from 'react';
-import { Plane, Train, BedDouble, Copy, Check, ExternalLink, Tag, X, Maximize2 } from 'lucide-react';
+import { Plane, Train, BedDouble, Copy, Check, ExternalLink, Tag, X, Maximize2, Receipt } from 'lucide-react';
 import type { BookingsData, PlacesData, CouponsData, CouponItem } from '../types';
+import { TaxFreeGuide } from './TaxFreeGuide';
+
+type SubTab = 'bookings' | 'coupons' | 'taxfree';
 
 interface Props {
   bookings: BookingsData;
@@ -9,6 +12,7 @@ interface Props {
 }
 
 export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => {
+  const [subTab, setSubTab] = useState<SubTab>('bookings');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [couponCat, setCouponCat] = useState<string>('全部');
   const [activeCoupon, setActiveCoupon] = useState<CouponItem | null>(null);
@@ -40,8 +44,58 @@ export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => 
   };
 
   return (
-    <section aria-label="票券與住宿" className="space-y-6">
-      {/* Flights */}
+    <section aria-label="票券與優惠" className="space-y-5">
+      {/* Sub-tabs */}
+      <div
+        role="tablist"
+        aria-label="票券與優惠分類"
+        className="flex gap-2 overflow-x-auto no-scrollbar pb-1"
+      >
+        <button
+          type="button"
+          role="tab"
+          id="subtab-bookings"
+          aria-selected={subTab === 'bookings'}
+          onClick={() => setSubTab('bookings')}
+          className={`comic-btn shrink-0 px-3.5 py-2 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer ${
+            subTab === 'bookings' ? 'bg-[#1E1B18] text-white' : 'bg-white text-[#1E1B18]'
+          }`}
+        >
+          <Plane className="w-4 h-4" aria-hidden="true" />
+          交通住宿
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="subtab-coupons"
+          aria-selected={subTab === 'coupons'}
+          onClick={() => setSubTab('coupons')}
+          className={`comic-btn shrink-0 px-3.5 py-2 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer ${
+            subTab === 'coupons' ? 'bg-[#D94E34] text-white' : 'bg-white text-[#1E1B18]'
+          }`}
+        >
+          <Tag className="w-4 h-4" aria-hidden="true" />
+          優惠券（{coupons.coupons.length}）
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="subtab-taxfree"
+          aria-selected={subTab === 'taxfree'}
+          onClick={() => setSubTab('taxfree')}
+          className={`comic-btn shrink-0 px-3.5 py-2 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer ${
+            subTab === 'taxfree' ? 'bg-[#2D6A4F] text-white' : 'bg-white text-[#1E1B18]'
+          }`}
+        >
+          <Receipt className="w-4 h-4" aria-hidden="true" />
+          退稅指南
+        </button>
+      </div>
+
+      {/* Sub-panel: Bookings */}
+      {subTab === 'bookings' && (
+        <div role="tabpanel" aria-labelledby="subtab-bookings" className="space-y-6">
+          {/* Flights */}
       <div>
         <h2 className="text-lg font-bold mb-3 flex items-center gap-2">
           <span className="w-8 h-8 rounded-lg bg-[#DBEAFE] border-2 border-[#1E1B18] flex items-center justify-center">
@@ -216,9 +270,19 @@ export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => 
           })}
         </div>
       </div>
+        </div>
+      )}
 
-      {/* Coupons */}
-      <div>
+      {/* Sub-panel: Tax-Free Guide */}
+      {subTab === 'taxfree' && (
+        <div role="tabpanel" aria-labelledby="subtab-taxfree">
+          <TaxFreeGuide />
+        </div>
+      )}
+
+      {/* Sub-panel: Coupons */}
+      {subTab === 'coupons' && (
+        <div role="tabpanel" aria-labelledby="subtab-coupons">
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
           <h2 className="text-lg font-bold flex items-center gap-2">
             <span className="w-8 h-8 rounded-lg bg-[#FFE4E6] border-2 border-[#1E1B18] flex items-center justify-center">
@@ -282,7 +346,8 @@ export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => 
             </div>
           ))}
         </div>
-      </div>
+        </div>
+      )}
 
       {/* Native Accessible Dialog for Full-Screen Barcode */}
       <dialog
