@@ -4,7 +4,8 @@ import itineraryRaw from '../data/itinerary.json';
 import bookingsRaw from '../data/bookings.json';
 import placesRaw from '../data/places.json';
 import referencesRaw from '../data/references.json';
-import type { ItineraryData, BookingsData, PlacesData, ReferencesData } from './types';
+import couponsRaw from '../data/coupons.json';
+import type { ItineraryData, BookingsData, PlacesData, ReferencesData, CouponsData } from './types';
 import { HeroComicIllustration } from './components/ComicIllustrations';
 import { ItineraryView } from './components/ItineraryView';
 import { BookingsView } from './components/BookingsView';
@@ -17,10 +18,11 @@ const itinerary = itineraryRaw as ItineraryData;
 const bookings = bookingsRaw as BookingsData;
 const places = placesRaw as PlacesData;
 const references = referencesRaw as ReferencesData;
+const coupons = couponsRaw as CouponsData;
 
 const navItems: { id: NavTab; label: string; icon: React.ReactNode }[] = [
   { id: 'itinerary', label: '每日行程', icon: <CalendarDays className="w-5 h-5" aria-hidden="true" /> },
-  { id: 'bookings', label: '票券住宿', icon: <Ticket className="w-5 h-5" aria-hidden="true" /> },
+  { id: 'bookings', label: '票券優惠', icon: <Ticket className="w-5 h-5" aria-hidden="true" /> },
   { id: 'map', label: '探索地圖', icon: <MapIcon className="w-5 h-5" aria-hidden="true" /> },
   { id: 'references', label: '靈感庫', icon: <BookOpen className="w-5 h-5" aria-hidden="true" /> },
 ];
@@ -87,7 +89,7 @@ export function App() {
         {activeTab === 'itinerary' && (
           <ItineraryView itinerary={itinerary} places={places} bookings={bookings} />
         )}
-        {activeTab === 'bookings' && <BookingsView bookings={bookings} places={places} />}
+        {activeTab === 'bookings' && <BookingsView bookings={bookings} places={places} coupons={coupons} />}
         {activeTab === 'map' && <ExploreMapView places={places} />}
         {activeTab === 'references' && <ReferencesView references={references} />}
       </main>

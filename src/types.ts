@@ -127,3 +127,21 @@ export interface ReferencesData {
   categories: string[];
   references: ReferenceItem[];
 }
+
+export interface CouponItem {
+  id: string;
+  store: string;
+  category: string;
+  discount: string;
+  summary: string;
+  validUntil: string;
+  imagePath: string;
+  notes: string;
+}
+
+export interface CouponsData {
+  version: string;
+  updatedAt: string;
+  categories: string[];
+  coupons: CouponItem[];
+}

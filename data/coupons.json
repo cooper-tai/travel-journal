@@ -1,0 +1,127 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T10:35:00+08:00",
+  "categories": ["藥妝", "電器", "運動戶外", "百貨"],
+  "coupons": [
+    {
+      "id": "cp-biccamera",
+      "store": "Bic Camera",
+      "category": "電器",
+      "discount": "免稅 10% + 最高 7% OFF",
+      "summary": "家電・3C 7% OFF｜日用品・藥妝 5% OFF｜日本清酒 3% OFF（獺祭、八海山除外）",
+      "validUntil": "2027/04/30",
+      "imagePath": "./coupons/biccamera.png",
+      "notes": "適用熊本店、天神 1 號館等。免稅後滿 5,000 日圓可用，Apple/遊戲主機等部分商品除外。"
+    },
+    {
+      "id": "cp-kojima",
+      "store": "KOJIMA × Bic Camera",
+      "category": "電器",
+      "discount": "免稅 10% + 最高 7% OFF",
+      "summary": "家電・3C 7% OFF｜日用品 5% OFF｜日本清酒 3% OFF（兩品牌皆通用）",
+      "validUntil": "2027/04/30",
+      "imagePath": "./coupons/kojima-biccamera.png",
+      "notes": "日本全國 KOJIMA 與 Bic Camera 店鋪皆可使用，結帳須同時掃描兩組條碼。"
+    },
+    {
+      "id": "cp-sundrug",
+      "store": "Sundrug（尚都樂客）",
+      "category": "藥妝",
+      "discount": "免稅 10% + 3% / 5% / 7% OFF",
+      "summary": "滿 1 萬折 3%｜滿 3 萬折 5%｜滿 5 萬折 7%（未稅）",
+      "validUntil": "未標示期限",
+      "imagePath": "./coupons/sundrug.jpg",
+      "notes": "熊本上通店等地圖清單門市皆可使用，僅限免稅結帳。"
+    },
+    {
+      "id": "cp-tsuruha",
+      "store": "Tsuruha（鶴羽藥妝）",
+      "category": "藥妝",
+      "discount": "免稅 10% + 3% / 5% / 7% OFF",
+      "summary": "滿 1 萬折 3%｜滿 3 萬折 5%｜滿 5 萬折 7%（含稅門檻）",
+      "validUntil": "未標示期限",
+      "imagePath": "./coupons/tsuruha.jpg",
+      "notes": "久留米鶴羽藥妝等門市適用，結帳前出示 QR Code。"
+    },
+    {
+      "id": "cp-matsukiyo",
+      "store": "松本清（Matsumoto Kiyoshi）",
+      "category": "藥妝",
+      "discount": "免稅 10% + 3% / 5% / 7% OFF",
+      "summary": "滿 1 萬折 3%｜滿 3 萬折 5%｜滿 5 萬折 7%",
+      "validUntil": "2027/03/31",
+      "imagePath": "./coupons/matsumotokiyoshi.png",
+      "notes": "專櫃化妝品、尿布、嬰兒食品等部分商品不適用。"
+    },
+    {
+      "id": "cp-welcia",
+      "store": "Welcia 藥局",
+      "category": "藥妝",
+      "discount": "免稅 10% + 3% / 5% / 8% OFF",
+      "summary": "滿 1 萬折 3%｜滿 3 萬折 5%｜滿 5 萬折 8%（未稅）",
+      "validUntil": "2027/03/31",
+      "imagePath": "./coupons/welcia.jpg",
+      "notes": "僅限免稅門市使用，專櫃化妝品等部分商品除外。"
+    },
+    {
+      "id": "cp-sugi",
+      "store": "SUGI 杉藥局",
+      "category": "藥妝",
+      "discount": "免稅 10% + 4% / 6% / 8% OFF",
+      "summary": "滿 1 萬折 4%｜滿 3 萬折 6%｜滿 5 萬折 8%",
+      "validUntil": "2027/02/28",
+      "imagePath": "./coupons/sugi-pharmacy.jpeg",
+      "notes": "僅限免稅結帳使用，處方藥與專櫃化妝品除外。"
+    },
+    {
+      "id": "cp-ohga",
+      "store": "福岡大賀藥局（OHGA Pharmacy）",
+      "category": "藥妝",
+      "discount": "每滿 1 萬日圓減 500 日圓",
+      "summary": "稅前每滿 10,000 日圓現折 500 日圓",
+      "validUntil": "2028/12/31",
+      "imagePath": "./coupons/ohga-pharmacy.jpeg",
+      "notes": "不可與其他優惠活動併用；處方藥與全家併設店除外。"
+    },
+    {
+      "id": "cp-sapporo",
+      "store": "札幌藥妝（Sapporo Drug Store）",
+      "category": "藥妝",
+      "discount": "免稅 10% + 5% / 7% OFF",
+      "summary": "基本再 5% OFF｜未稅滿 38,888 日圓再 7% OFF",
+      "validUntil": "未標示期限",
+      "imagePath": "./coupons/sapporo-drugstore.jpg",
+      "notes": "結帳前出示護照與此優惠券（福岡天神/博多周邊若有分店可使用）。"
+    },
+    {
+      "id": "cp-alpen",
+      "store": "Alpen Outdoors / Sports DEPO",
+      "category": "運動戶外",
+      "discount": "退稅 + 5% OFF",
+      "summary": "Alpen FUKUOKA 等全店適用 5% OFF + 退稅",
+      "validUntil": "2027/12/31",
+      "imagePath": "./coupons/alpen.jpg",
+      "notes": "單筆含稅滿 5,500 日圓適用，Alpen FUKUOKA（博多運河城）可使用。"
+    },
+    {
+      "id": "cp-snowpeak",
+      "store": "Snow Peak",
+      "category": "運動戶外",
+      "discount": "免稅 + 最高 7% OFF / 贈好禮",
+      "summary": "滿 1 萬贈鈦金屬叉匙或雪拉碗｜3 萬 5% OFF｜5 萬 7% OFF",
+      "validUntil": "2027/03/31",
+      "imagePath": "./coupons/snow-peak.png",
+      "notes": "適用 AMU PLAZA 熊本店、太宰府店、ONE FUKUOKA BLDG. 店。"
+    },
+    {
+      "id": "cp-daimaru",
+      "store": "大丸百貨・松坂屋百貨",
+      "category": "百貨",
+      "discount": "退稅 + 5% OFF + 美食券",
+      "summary": "大丸福岡天神店購物退稅 & 5% OFF 優惠券",
+      "validUntil": "2027/08/31",
+      "imagePath": "./coupons/daimaru-matsuzakaya.png",
+      "notes": "含稅滿 3,000 日圓以上出示條碼（食品、餐廳、咖啡廳除外）。"
+    }
+  ]
+}

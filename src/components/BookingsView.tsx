@@ -1,14 +1,33 @@
-import React, { useState } from 'react';
-import { Plane, Train, BedDouble, Copy, Check, ExternalLink } from 'lucide-react';
-import type { BookingsData, PlacesData } from '../types';
+import React, { useState, useRef } from 'react';
+import { Plane, Train, BedDouble, Copy, Check, ExternalLink, Tag, X, Maximize2 } from 'lucide-react';
+import type { BookingsData, PlacesData, CouponsData, CouponItem } from '../types';
 
 interface Props {
   bookings: BookingsData;
   places: PlacesData;
+  coupons: CouponsData;
 }
 
-export const BookingsView: React.FC<Props> = ({ bookings, places }) => {
+export const BookingsView: React.FC<Props> = ({ bookings, places, coupons }) => {
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [couponCat, setCouponCat] = useState<string>('全部');
+  const [activeCoupon, setActiveCoupon] = useState<CouponItem | null>(null);
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
+
+  const openCouponModal = (c: CouponItem) => {
+    setActiveCoupon(c);
+    dialogRef.current?.showModal();
+  };
+
+  const closeCouponModal = () => {
+    dialogRef.current?.close();
+    setActiveCoupon(null);
+  };
+
+  const filteredCoupons =
+    couponCat === '全部'
+      ? coupons.coupons
+      : coupons.coupons.filter((c) => c.category === couponCat);
 
   const copyText = async (id: string, text: string) => {
     try {
@@ -197,6 +216,105 @@ export const BookingsView: React.FC<Props> = ({ bookings, places }) => {
           })}
         </div>
       </div>
+
+      {/* Coupons */}
+      <div>
+        <h2 className="text-lg font-bold mb-3 flex items-center gap-2">
+          <span className="w-8 h-8 rounded-lg bg-[#FFE4E6] border-2 border-[#1E1B18] flex items-center justify-center">
+            <Tag className="w-4 h-4" aria-hidden="true" />
+          </span>
+          購物免稅優惠券（{coupons.coupons.length} 張）
+        </h2>
+
+        <div className="flex gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2">
+          {['全部', ...coupons.categories].map((cat) => (
+            <button
+              key={cat}
+              type="button"
+              onClick={() => setCouponCat(cat)}
+              className={`shrink-0 px-3 py-1 rounded-full text-xs font-bold border-2 border-[#1E1B18] cursor-pointer ${
+                couponCat === cat ? 'bg-[#1E1B18] text-white' : 'bg-white text-[#1E1B18]'
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {filteredCoupons.map((c) => (
+            <div key={c.id} className="comic-panel-sm p-3.5 bg-white flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-1.5">
+                  <span className="text-xs font-bold px-2 py-0.5 rounded bg-[#F4B942]/60 border border-[#1E1B18]">
+                    {c.category}
+                  </span>
+                  <span className="font-mono-ticket text-xs text-[#57534E]">
+                    ~{c.validUntil}
+                  </span>
+                </div>
+                <h3 className="text-base font-bold text-[#1E1B18]">{c.store}</h3>
+                <div className="text-xs font-bold text-[#D94E34] mt-0.5">{c.discount}</div>
+                <p className="text-xs text-[#57534E] mt-1.5 leading-relaxed">{c.summary}</p>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => openCouponModal(c)}
+                className="comic-btn mt-3 px-3 py-2 bg-[#FFF8EB] hover:bg-[#F4B942]/35 text-xs font-bold inline-flex items-center justify-center gap-1.5 cursor-pointer"
+              >
+                <Maximize2 className="w-3.5 h-3.5 text-[#D94E34]" aria-hidden="true" />
+                點開條碼大圖
+              </button>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Native Accessible Dialog for Full-Screen Barcode */}
+      <dialog
+        ref={dialogRef}
+        aria-labelledby="coupon-modal-title"
+        onClick={(e) => {
+          if (e.target === dialogRef.current) closeCouponModal();
+        }}
+        className="m-auto max-w-lg w-[94vw] max-h-[92vh] rounded-2xl border-[3px] border-[#1E1B18] bg-white p-0 shadow-[6px_6px_0_#1E1B18] backdrop:bg-black/60"
+      >
+        {activeCoupon && (
+          <div className="flex flex-col max-h-[90vh]">
+            <div className="flex items-center justify-between gap-2 p-3.5 border-b-2 border-[#1E1B18] bg-[#FAF7F2]">
+              <div>
+                <h3 id="coupon-modal-title" className="text-base font-bold text-[#1E1B18]">
+                  {activeCoupon.store}
+                </h3>
+                <div className="text-xs font-bold text-[#D94E34]">
+                  {activeCoupon.discount}（效期：{activeCoupon.validUntil}）
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={closeCouponModal}
+                aria-label="關閉優惠券"
+                className="comic-btn p-2 bg-white cursor-pointer"
+              >
+                <X className="w-4 h-4" aria-hidden="true" />
+              </button>
+            </div>
+            <div className="p-3 overflow-y-auto bg-white text-center">
+              <img
+                src={activeCoupon.imagePath}
+                alt={`${activeCoupon.store} 優惠券條碼`}
+                className="w-full h-auto rounded-lg border border-[#1E1B18]/20"
+              />
+              {activeCoupon.notes && (
+                <p className="text-xs text-[#57534E] text-left mt-2.5 bg-[#FAF7F2] p-2.5 rounded-lg border border-[#1E1B18]/20">
+                  {activeCoupon.notes}
+                </p>
+              )}
+            </div>
+          </div>
+        )}
+      </dialog>
     </section>
   );
 };
