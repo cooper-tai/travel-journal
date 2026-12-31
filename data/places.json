@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "updatedAt": "2026-12-30T10:10:00+08:00",
+  "version": "1.4.0",
+  "updatedAt": "2026-12-31T15:57:00+08:00",
   "source": {
     "myMapsId": "1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE",
     "myMapsUrl": "https://www.google.com/maps/d/viewer?mid=1LhwKtYOr1ioHq9tfkv0_HhDCXqTe0CE"
@@ -9,7 +9,7 @@
     {
       "id": "day-group-1",
       "title": "1/15 - 1/17熊本市區",
-      "count": 29
+      "count": 30
     },
     {
       "id": "day-group-2",
@@ -19,12 +19,12 @@
     {
       "id": "day-group-3",
       "title": "1/17 - 1/19 久留米",
-      "count": 26
+      "count": 27
     },
     {
       "id": "day-group-4",
       "title": "1/19 - 1/23 福岡",
-      "count": 55
+      "count": 66
     }
   ],
   "places": [
@@ -405,6 +405,20 @@
       "status": "candidate"
     },
     {
+      "id": "p-01-030-27b13a",
+      "name": "Mekkemon Sushi 迴轉壽司",
+      "regionGroup": "1/15 - 1/17熊本市區",
+      "category": "餐廳",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 32.7888631,
+      "lng": 130.6888831,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mekkemon+Sushi+%E8%BF%B4%E8%BD%89%E5%A3%BD%E5%8F%B8+%E7%86%8A%E6%9C%AC",
+      "notes": "餐廳特色與用餐體驗\n現捏壽司與職人互動：不同於全自動化的迴轉壽司店，這裡可以直接看到師傅在吧檯現場捏製壽司；透過平板單點的新鮮壽司，有時師傅還會直接親手遞上，生魚片與鮮蝦等食材的新鮮度頗受好評。\n\n多語系平板點餐＋自由拿取：除了直接從轉盤上拿取壽司，每桌都設有支援英文介面的自助點餐平板，可以輕鬆加點現做壽司、炸物與湯品，點餐非常友善。桌上也有熱水龍頭與抹茶粉，可自行沖泡抹茶。\n\n親子友善：空間整潔且適合帶小朋友同行，提供無障礙出入口、洗手間與停車場；付款支援信用卡與 PayPay（但不收交通 IC 卡、Rakuten Pay、au Pay 等）。",
+      "status": "candidate"
+    },
+    {
       "id": "p-02-001-01555a",
       "name": "阿蘇車站",
       "regionGroup": "1/16 阿蘇",
@@ -768,6 +782,18 @@
       "lng": 130.5141649,
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ichinoken+%E6%97%A5%E5%BC%8F%E5%AE%9A%E9%A3%9F+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
       "notes": "營業時間：週一至週二 11:00 – 15:00；週三至週日 11:00 – 15:00、17:30 – 20:30",
+      "status": "candidate"
+    },
+    {
+      "id": "p-03-027-c6d6a3",
+      "name": "浮羽神社（千本鳥居 ）",
+      "regionGroup": "1/17 - 1/19 久留米",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.3230078,
+      "lng": 130.7917393,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%AE%E7%BE%BD%E7%A5%9E%E7%A4%BE%EF%BC%88%E5%8D%83%E6%9C%AC%E9%B3%A5%E5%B1%85+%EF%BC%89+%E4%B9%85%E7%95%99%E7%B1%B3+%E7%A6%8F%E5%B2%A1",
+      "notes": "這間神社最經典的畫面，就是沿著山坡一路向上延伸的 91 座紅色鳥居。爬到最高處的本殿回頭看，可以一次把紅色鳥居隧道和整片筑後平原、果園街景拍進鏡頭裡，天氣好時甚至能遠眺原鶴溫泉和耳納連山，視野非常震撼。",
       "status": "candidate"
     },
     {
@@ -1457,6 +1483,140 @@
       "lng": 130.3946935,
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Flying+Tiger+Copenhagen+%E7%A6%8F%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97+%E6%97%A5%E5%BC%8F%E9%9B%9C%E8%B2%A8",
       "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-056-89c94a",
+      "name": "博多天婦羅 たかお",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5904868,
+      "lng": 130.3989323,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%A4%A9%E5%A9%A6%E7%BE%85+%E3%81%9F%E3%81%8B%E3%81%8A",
+      "notes": "福岡非常受歡迎的連鎖天婦羅定食專門店，主打「現炸酥脆、高 CP 值」\n\n用餐尖峰時段（尤其是中午 12:00～13:30、晚上 18:00～20:00）通常需要排隊，建議稍微避開正餐時間，會比較輕鬆。\n\n餐廳亮點\n免費無限續加小菜：最具特色的是桌上提供的昆布明太子（昆布めんたい）與淺漬時蔬，兩者都可以免費續加，非常下飯。另外也有免費提供的黑烏龍茶，剛好解油膩。\n\n現點現炸、分批上菜：不同於一般一次端上桌的炸物，師傅會依照食材熟度分批現炸，直接夾到你面前的鐵盤上，確保每一口都是熱騰騰、外酥內嫩的狀態。\n\n主打定食套餐：價格親民，通常包含多樣海鮮、肉類與當季野菜，搭配白飯、味噌湯與特調天婦羅醬汁（也有提供多種風味鹽可搭配）。\n\n常見推薦定食\nたかお定食（招牌綜合定食）：最經典的入門選擇，通常包含炸蝦、豚肉、魚類（如竹莢魚或季節魚）以及 3 種當季野菜。\n\n季節限定定食：會隨著四季更換當令食材（例如牡蠣、松葉蟹等），選擇多元。\n\n也可以視食量單點喜歡的炸物或白飯。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-057-1567df",
+      "name": "櫛田神社",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5929546,
+      "lng": 130.4104589,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE+%E7%A6%8F%E5%B2%A1",
+      "notes": "福岡博多最具代表性的古老神社，當地人親切地稱它為「櫛田先生（お櫛田さん）」，被視為博多的總鎮守，主要祈求不老長壽與生意興隆\n\n神社亮點與必看\n巨型「裝飾山笠」：這是櫛田神社最有名的看點。每年 7 月舉辦「博多祇園山笠」祭典時使用的華麗巨型山笠，平時就常設展示在境內（只有 6 月底會更換整修），高度與精細度都非常震撼。\n\n千年銀杏（夫婦銀杏）：境內有樹齡超過千年的銀杏樹，是福岡知名的長壽與良緣象徵。\n\n力石與靈泉鶴之井：本殿旁擺放著過去力士用來比力氣的「力石」；還有一口相傳喝了能延年益壽的「靈泉鶴之井」（目前僅供參拜觀賞，不可飲用）。\n\n樓門十二生肖惠方盤：入口樓門的天花板上有個巨大的彩色圓盤，上面繪有十二生肖，每年除夕會轉動指針指向新的一年的吉祥方位。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-058-823cd2",
+      "name": "LaLaport 福岡",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.5651676,
+      "lng": 130.4409414,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport+%E7%A6%8F%E5%B2%A1",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-059-57c8d0",
+      "name": "福岡塔",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [
+        "親子友善"
+      ],
+      "lat": 33.5932846,
+      "lng": 130.35151,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%A1%94",
+      "notes": "高 234 公尺，是日本最高的海濱塔，外觀由 8,000 片半反射鏡面覆蓋，在陽光下非常醒目。\n\n必看亮點：搭乘高速電梯約 70 秒直達 123 公尺高的5 樓展望台，360 度俯瞰博多灣、能古島與福岡市景。傍晚來可以一次看到夕陽跟點燈夜景；冬天外牆也常有季節限定的燈光秀。\n\n親子加分：4 樓有咖啡廳與休憩區，展望台裡也有適合拍照的「戀人之聖地」裝置與紀念幣機。\n\n開放時間：09:30～22:00（最後入場 21:30）。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-060-4dd197",
+      "name": "teamLab森林 福岡 - SBI SECURITIES Co., Ltd.",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5949959,
+      "lng": 130.3636745,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=teamLab%E6%A3%AE%E6%9E%97+%E7%A6%8F%E5%B2%A1+-+SBI+SECURITIES+Co.%2C+Ltd.",
+      "notes": "位於 BOSS E・ZO FUKUOKA 娛樂大樓的 5 樓，由日本知名的數位藝術團隊 teamLab 打造，主打「捕捉並收集的森林」與「運動森林」兩大區域，互動性非常高。\n\n必玩亮點：\n\n捕捉與收集：下載官方 App，用手電筒或手指在牆上「捕捉」會跑動的動物，收集到手機圖鑑後再放生回去，小朋友通常會玩到不想走。\n\n運動森林：充滿光影、會隨踩踏變色的彈跳地板與斜坡空間，需要手腳並用探索。\n\n貼心提醒：建議提前線上買票避開現場排隊；裡面有些地板是斜面或凹凸軟墊，建議大人跟小孩都穿好走的球鞋（現場也可免費租借）。\n\n停留時間：約 1.5～2 小時。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-061-6c8d0d",
+      "name": "MARK IS Fukuoka Momochi",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "購物",
+      "tags": [],
+      "lat": 33.592234,
+      "lng": 130.3645564,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=MARK+IS+Fukuoka+Momochi+%E7%A6%8F%E5%B2%A1",
+      "notes": "有美食街、餐廳、UNIQLO、超市與兒童空間，用餐非常方便。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-062-1fb0a8",
+      "name": "福岡麵包超人兒童博物館 in 購物商場",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5951049,
+      "lng": 130.4058425,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E9%BA%B5%E5%8C%85%E8%B6%85%E4%BA%BA%E5%85%92%E7%AB%A5%E5%8D%9A%E7%89%A9%E9%A4%A8+in+%E8%B3%BC%E7%89%A9%E5%95%86%E5%A0%B4",
+      "notes": "位置：就在中洲川端站直通的 Hakata Riverain Mall 5～6 樓，從你住的飯店過橋走 3 分鐘就到。\n\n亮點：完全室內不怕冷，互動設施非常豐富（如果同行小朋友年紀偏小會玩到瘋）。即使不進博物館，旁邊也有冷泉公園與川端通商店街可以順路走走。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-063-0209d4",
+      "name": "福岡市科學館",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.5774099,
+      "lng": 130.3782313,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E7%A7%91%E5%AD%B8%E9%A4%A8",
+      "notes": "車程：從中洲川端站搭地鐵到「六本松站」直達，約 15～20 分鐘。\n\n亮點：就在大濠公園南邊不遠，非常適合跟大濠公園排成同一天（早上戶外放電、下午進室內吹暖氣）。館內有超大圓頂星象儀、物理與宇宙互動體驗區，空間新穎又舒服。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-064-f9213a",
+      "name": "海洋世界海之中道",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "觀光",
+      "tags": [],
+      "lat": 33.660851,
+      "lng": 130.363413,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E6%B5%B7%E4%B9%8B%E4%B8%AD%E9%81%93+%E7%A6%8F%E5%B2%A1",
+      "notes": "館內必看亮點\n博多灣背景海豚與海獅秀：館內人氣最高的節目。戶外半開放的表演池背對著博多灣，可以一邊看著海景、一邊欣賞海豚跳躍與海獅互動表演。\n\n九州外海巨型水槽：高達數公尺的壯觀主水槽，裡面有大量沙丁魚群、鯊魚、魟魚穿梭其中；館內也有「沙丁魚風暴（外海餵食秀）」，數萬隻沙丁魚同步變換隊形的畫面非常震撼。\n\n海獺區（可愛人氣王）：這裡是日本少數還能看到可愛海獺的水族館之一，每天的餵食時間（海獺會敲開貝殼或漂浮在水面上吃東西）往往擠滿人潮。\n\n企鵝之丘與九州河流生態：能近距離觀察企鵝游泳與散步，並結合九州阿蘇、有明海等地的特色淡水與潮間帶生物展示。",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-065-021d71",
+      "name": "Shake Shack 博多店 想吃",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5888448,
+      "lng": 130.418438,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shake+Shack+%E5%8D%9A%E5%A4%9A%E5%BA%97+%E6%83%B3%E5%90%83",
+      "notes": "",
+      "status": "candidate"
+    },
+    {
+      "id": "p-04-066-0b0dca",
+      "name": "Hyotan no Kaiten Sushi 迴轉壽司",
+      "regionGroup": "1/19 - 1/23 福岡",
+      "category": "餐廳",
+      "tags": [],
+      "lat": 33.5897505,
+      "lng": 130.3989819,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hyotan+no+Kaiten+Sushi+%E8%BF%B4%E8%BD%89%E5%A3%BD%E5%8F%B8+%E7%A6%8F%E5%B2%A1",
+      "notes": "福岡天神 Solaria Stage 專門店街 B2F，與西鐵福岡（天神）站直通，是當地人氣很高、觀光客也常排隊的迴轉壽司店。整體價位比一般平價百元迴轉壽司稍微高一些，但漁獲新鮮度與壽司種類獲得許多好評。\n\n餐廳特色與用餐體驗\n現點現做、品質穩定：評論指出目前壽司主要改為現點現做而非在轉盤上空轉，師傅會在你點餐後現捏送上桌（一次最多可點 5 種）。除了生魚片與大腹鮪魚（O-toro），店內的螃蟹可樂餅與鰻魚（Unagi）也被不少食客推薦。\n\n多語系點餐友善：店內提供平板或掃碼（QR Code）線上點餐，支援日文、英文與中文介面，並附有餐點照片，點餐幾乎沒有語言障礙。\n\n座位與排隊狀況：店內空間不大、座位數有限（以吧檯與少數桌位為主），較適合小家庭或 1～3 人前往，不太適合大型團體。正餐尖峰時段通常需要候位 15～40 分鐘左右；若想避開人潮，建議在下午 2 點過後的離峰時段前往。",
       "status": "candidate"
     }
   ]

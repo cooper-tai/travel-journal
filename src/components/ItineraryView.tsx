@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { MapPin, Train, Plane, Utensils, BedDouble, Sparkles, Clock, ExternalLink, Baby, Star } from 'lucide-react';
+import { MapPin, Train, Plane, Utensils, BedDouble, Sparkles, Clock, ExternalLink, Baby, Star, ShoppingBag } from 'lucide-react';
 import type { ItineraryData, PlacesData, BookingsData, Place } from '../types';
 
 interface Props {
@@ -14,8 +14,27 @@ const slotBadgeStyle: Record<string, { bg: string; label: string; icon: React.Re
   transit: { bg: 'bg-[#E5E7EB]', label: '交通', icon: <Train className="w-4 h-4" aria-hidden="true" /> },
   spot: { bg: 'bg-[#D1FAE5]', label: '景點', icon: <MapPin className="w-4 h-4" aria-hidden="true" /> },
   food: { bg: 'bg-[#FFE4E6]', label: '美食', icon: <Utensils className="w-4 h-4" aria-hidden="true" /> },
+  shop: { bg: 'bg-[#FCE7F3]', label: '購物', icon: <ShoppingBag className="w-4 h-4" aria-hidden="true" /> },
   hotel: { bg: 'bg-[#EDE9FE]', label: '住宿', icon: <BedDouble className="w-4 h-4" aria-hidden="true" /> },
   backup: { bg: 'bg-[#FEF9C3]', label: '備選', icon: <Sparkles className="w-4 h-4" aria-hidden="true" /> },
+};
+
+const cuisineHintById: Record<string, string> = {
+  'p-01-005-f7a84a': '炸豬排',
+  'p-01-006-46c1f6': '蕎麥麵・親子丼',
+  'p-01-014-3b8b6f': '炸豬排',
+  'p-01-018-1e6df7': '日式早餐定食',
+  'p-01-019-4b64c6': '咖啡輕食',
+  'p-01-020-3ffb50': '早午餐麵包',
+  'p-03-018-789632': '拉麵',
+  'p-03-023-d54a20': '拉麵',
+  'p-04-040-924c82': '燒咖哩',
+  'p-04-065-021d71': '美式漢堡',
+};
+
+const formatBtnName = (p: Place) => {
+  const hint = cuisineHintById[p.id];
+  return hint ? `${p.name}（${hint}）` : p.name;
 };
 
 export const ItineraryView: React.FC<Props> = ({ itinerary, places, bookings }) => {
@@ -185,7 +204,7 @@ export const ItineraryView: React.FC<Props> = ({ itinerary, places, bookings }) 
                           className="comic-btn px-3 py-1.5 bg-[#FFF8EB] hover:bg-[#F4B942]/30 text-xs font-bold inline-flex items-center gap-1.5"
                         >
                           <MapPin className="w-3.5 h-3.5 text-[#57534E]" aria-hidden="true" />
-                          備選：{bp.name}
+                          備選：{formatBtnName(bp)}
                         </a>
                       ))}
                       {linkedPlace?.mapUrl && (
@@ -196,7 +215,7 @@ export const ItineraryView: React.FC<Props> = ({ itinerary, places, bookings }) 
                           className="comic-btn px-3 py-1.5 bg-[#FAF7F2] hover:bg-[#F4B942]/30 text-xs font-bold inline-flex items-center gap-1.5"
                         >
                           <MapPin className="w-3.5 h-3.5 text-[#D94E34]" aria-hidden="true" />
-                          開啟 Google Maps
+                          {backupPlaces.length > 0 ? `首選：${formatBtnName(linkedPlace)}` : '開啟 Google Maps'}
                         </a>
                       )}
                     </div>

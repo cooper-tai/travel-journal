@@ -75,7 +75,7 @@ export interface BookingsData {
 export interface ItinerarySlot {
   period: string;
   time: string;
-  type: 'flight' | 'train' | 'transit' | 'spot' | 'food' | 'hotel' | 'backup';
+  type: 'flight' | 'train' | 'transit' | 'spot' | 'food' | 'shop' | 'hotel' | 'backup';
   title: string;
   placeId?: string;
   backupPlaceIds?: string[];
